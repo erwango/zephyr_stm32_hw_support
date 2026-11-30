@@ -1,8 +1,8 @@
 {
   "ref": "main",
-  "zephyr_commit": "d71f540acf6bf6e7360e668d970be5b43d6228f5",
+  "zephyr_commit": "add26c03d61f469481fefca6256da82a3aff831a",
   "hal_stm32_commit": "ba344b95636b154092d139b9ce4640c629c3c05a",
-  "generated_at": "2026-11-27T14:34:50Z",
+  "generated_at": "2026-11-30T08:33:44Z",
   "series": [
     {
       "name": "stm32c0x",
@@ -2426,10 +2426,10 @@
           "title": "ST STM32 Ethernet MAC",
           "binding_path": "dts/bindings/ethernet/st,stm32-ethernet.yaml",
           "driver_paths": [
-            "drivers/ethernet/eth_stm32_hal_v1.c",
             "drivers/ethernet/eth_stm32_hal_v2.c",
-            "drivers/ethernet/eth_stm32_hal_common.c",
             "drivers/ethernet/eth_stm32_hal2.c",
+            "drivers/ethernet/eth_stm32_hal_common.c",
+            "drivers/ethernet/eth_stm32_hal_v1.c",
             "drivers/ethernet/dwc_mac/eth_stm32_dwc_ether_1000.c",
             "drivers/ethernet/dwc_mac/eth_stm32_dwc_ether_qos.c"
           ],
@@ -10374,8 +10374,8 @@
           "title": "",
           "binding_path": "dts/bindings/rtc/st,stm32-rtc.yaml",
           "driver_paths": [
-            "drivers/rtc/rtc_stm32.c",
-            "drivers/counter/counter_stm32_rtc.c"
+            "drivers/counter/counter_stm32_rtc.c",
+            "drivers/rtc/rtc_stm32.c"
           ],
           "series_support": {
             "stm32c0x": "supported",
