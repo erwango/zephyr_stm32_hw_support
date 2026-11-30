@@ -2,17 +2,13 @@ name: Update STM32 HW support data
 
 on:
   schedule:
-    # One entry per UTC offset that 06:00/14:00 Europe/Paris time can fall
-    # on (CET = UTC+1, CEST = UTC+2). The "gate" job below keeps only the
-    # entry matching the *current* DST season, so "update" effectively
-    # runs at 06:00/14:00 Paris local time year-round. Each hour has its
-    # own cron line (rather than "0 4,5 * * *") so github.event.schedule
-    # identifies which one fired, since GitHub Actions schedules routinely
-    # run several hours late and the wall-clock hour at execution time can
-    # no longer be trusted to tell them apart.
-    - cron: "0 4 * * *"
+    # Approximately 06:00/14:00 Europe/Paris (CET); off by an hour during
+    # CEST, and GitHub's schedule event is routinely delivered hours late
+    # regardless (not fixable from this repo, see 267ef50 history) -
+    # exact local time isn't critical here, so "update" below runs
+    # unconditionally on every delivered schedule event rather than
+    # skipping late or off-season ones.
     - cron: "0 5 * * *"
-    - cron: "0 12 * * *"
     - cron: "0 13 * * *"
   workflow_dispatch: {}
 
@@ -20,35 +16,7 @@ permissions:
   contents: write
 
 jobs:
-  gate:
-    runs-on: ubuntu-latest
-    outputs:
-      run: ${{ steps.check.outputs.run }}
-    steps:
-      - name: Check this slot matches the current Europe/Paris DST season
-        id: check
-        run: |
-          if [ "${{ github.event_name }}" != "schedule" ]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          # The DST season (CET/CEST), unlike the wall-clock hour, doesn't
-          # drift when the schedule event fires late.
-          case "${{ github.event.schedule }}" in
-            "0 4 * * *"|"0 12 * * *") want="+0200" ;; # CEST slot
-            "0 5 * * *"|"0 13 * * *") want="+0100" ;; # CET slot
-            *) want="" ;;
-          esac
-          offset=$(TZ=Europe/Paris date +%z)
-          if [ "$offset" = "$want" ]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "run=false" >> "$GITHUB_OUTPUT"
-          fi
-
   update:
-    needs: gate
-    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout dashboard repo
