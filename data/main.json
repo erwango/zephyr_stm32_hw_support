@@ -2,7 +2,7 @@
   "ref": "main",
   "zephyr_commit": "df7ac29b3886d29eacd0975e16e9c84187534c20",
   "hal_stm32_commit": "3670b901d32d097c8c1f8de86d838c1823f2acb3",
-  "generated_at": "2026-12-03T09:51:20Z",
+  "generated_at": "2026-12-03T13:50:52Z",
   "series": [
     {
       "name": "stm32c0x",
@@ -6474,47 +6474,6 @@
           }
         },
         {
-          "compatible": "st,stm32-qdec",
-          "title": "",
-          "binding_path": "dts/bindings/sensor/st,stm32-qdec.yaml",
-          "driver_paths": [
-            "drivers/sensor/st/qdec_stm32/qdec_stm32.c"
-          ],
-          "series_support": {
-            "stm32c0x": "supported",
-            "stm32c5x": "supported",
-            "stm32f0x": "supported",
-            "stm32f1x": "supported",
-            "stm32f2x": "supported",
-            "stm32f3x": "supported",
-            "stm32f4x": "supported",
-            "stm32f7x": "supported",
-            "stm32g0x": "supported",
-            "stm32g4x": "supported",
-            "stm32g5x": "supported",
-            "stm32h5x": "supported",
-            "stm32h7px": "supported",
-            "stm32h7rsx": "supported",
-            "stm32h7x": "supported",
-            "stm32l0x": "supported",
-            "stm32l1x": "supported",
-            "stm32l4x": "supported",
-            "stm32l5x": "supported",
-            "stm32mp13x": "supported",
-            "stm32mp1x": "absent",
-            "stm32mp2x": "absent",
-            "stm32n6x": "supported",
-            "stm32u0x": "supported",
-            "stm32u3x": "supported",
-            "stm32u5x": "supported",
-            "stm32wb0x": "supported",
-            "stm32wbax": "supported",
-            "stm32wbx": "supported",
-            "stm32wl3x": "supported",
-            "stm32wlx": "supported"
-          }
-        },
-        {
           "compatible": "st,stm32-temp",
           "title": "",
           "binding_path": "dts/bindings/sensor/st,stm32-temp.yaml",
@@ -9156,56 +9115,6 @@
     },
     {
       "group": "system",
-      "name": "counter",
-      "baseline": false,
-      "source": "devicetree",
-      "section": "hardware",
-      "apis": [
-        {
-          "compatible": "st,stm32-counter",
-          "title": "",
-          "binding_path": "dts/bindings/counter/st,stm32-counter.yaml",
-          "driver_paths": [
-            "drivers/counter/counter_stm32_timer.c"
-          ],
-          "series_support": {
-            "stm32c0x": "supported",
-            "stm32c5x": "supported",
-            "stm32f0x": "supported",
-            "stm32f1x": "supported",
-            "stm32f2x": "supported",
-            "stm32f3x": "supported",
-            "stm32f4x": "supported",
-            "stm32f7x": "supported",
-            "stm32g0x": "supported",
-            "stm32g4x": "supported",
-            "stm32g5x": "supported",
-            "stm32h5x": "supported",
-            "stm32h7px": "supported",
-            "stm32h7rsx": "supported",
-            "stm32h7x": "supported",
-            "stm32l0x": "supported",
-            "stm32l1x": "supported",
-            "stm32l4x": "supported",
-            "stm32l5x": "supported",
-            "stm32mp13x": "supported",
-            "stm32mp1x": "supported",
-            "stm32mp2x": "not_ported",
-            "stm32n6x": "supported",
-            "stm32u0x": "supported",
-            "stm32u3x": "supported",
-            "stm32u5x": "supported",
-            "stm32wb0x": "supported",
-            "stm32wbax": "supported",
-            "stm32wbx": "supported",
-            "stm32wl3x": "supported",
-            "stm32wlx": "supported"
-          }
-        }
-      ]
-    },
-    {
-      "group": "system",
       "name": "dma",
       "baseline": false,
       "source": "devicetree",
@@ -10223,56 +10132,6 @@
     },
     {
       "group": "system",
-      "name": "pwm",
-      "baseline": false,
-      "source": "devicetree",
-      "section": "hardware",
-      "apis": [
-        {
-          "compatible": "st,stm32-pwm",
-          "title": "",
-          "binding_path": "dts/bindings/pwm/st,stm32-pwm.yaml",
-          "driver_paths": [
-            "drivers/pwm/pwm_stm32.c"
-          ],
-          "series_support": {
-            "stm32c0x": "supported",
-            "stm32c5x": "supported",
-            "stm32f0x": "supported",
-            "stm32f1x": "supported",
-            "stm32f2x": "supported",
-            "stm32f3x": "supported",
-            "stm32f4x": "supported",
-            "stm32f7x": "supported",
-            "stm32g0x": "supported",
-            "stm32g4x": "supported",
-            "stm32g5x": "supported",
-            "stm32h5x": "supported",
-            "stm32h7px": "supported",
-            "stm32h7rsx": "supported",
-            "stm32h7x": "supported",
-            "stm32l0x": "supported",
-            "stm32l1x": "supported",
-            "stm32l4x": "supported",
-            "stm32l5x": "supported",
-            "stm32mp13x": "supported",
-            "stm32mp1x": "supported",
-            "stm32mp2x": "supported",
-            "stm32n6x": "supported",
-            "stm32u0x": "supported",
-            "stm32u3x": "supported",
-            "stm32u5x": "supported",
-            "stm32wb0x": "supported",
-            "stm32wbax": "supported",
-            "stm32wbx": "supported",
-            "stm32wl3x": "supported",
-            "stm32wlx": "supported"
-          }
-        }
-      ]
-    },
-    {
-      "group": "system",
       "name": "regulator",
       "baseline": false,
       "source": "devicetree",
@@ -10372,7 +10231,157 @@
       ]
     },
     {
-      "group": "system",
+      "group": "timing",
+      "name": "counter",
+      "baseline": false,
+      "source": "devicetree",
+      "section": "hardware",
+      "apis": [
+        {
+          "compatible": "st,stm32-counter",
+          "title": "",
+          "binding_path": "dts/bindings/counter/st,stm32-counter.yaml",
+          "driver_paths": [
+            "drivers/counter/counter_stm32_timer.c"
+          ],
+          "series_support": {
+            "stm32c0x": "supported",
+            "stm32c5x": "supported",
+            "stm32f0x": "supported",
+            "stm32f1x": "supported",
+            "stm32f2x": "supported",
+            "stm32f3x": "supported",
+            "stm32f4x": "supported",
+            "stm32f7x": "supported",
+            "stm32g0x": "supported",
+            "stm32g4x": "supported",
+            "stm32g5x": "supported",
+            "stm32h5x": "supported",
+            "stm32h7px": "supported",
+            "stm32h7rsx": "supported",
+            "stm32h7x": "supported",
+            "stm32l0x": "supported",
+            "stm32l1x": "supported",
+            "stm32l4x": "supported",
+            "stm32l5x": "supported",
+            "stm32mp13x": "supported",
+            "stm32mp1x": "supported",
+            "stm32mp2x": "not_ported",
+            "stm32n6x": "supported",
+            "stm32u0x": "supported",
+            "stm32u3x": "supported",
+            "stm32u5x": "supported",
+            "stm32wb0x": "supported",
+            "stm32wbax": "supported",
+            "stm32wbx": "supported",
+            "stm32wl3x": "supported",
+            "stm32wlx": "supported"
+          }
+        }
+      ]
+    },
+    {
+      "group": "timing",
+      "name": "pwm",
+      "baseline": false,
+      "source": "devicetree",
+      "section": "hardware",
+      "apis": [
+        {
+          "compatible": "st,stm32-pwm",
+          "title": "",
+          "binding_path": "dts/bindings/pwm/st,stm32-pwm.yaml",
+          "driver_paths": [
+            "drivers/pwm/pwm_stm32.c"
+          ],
+          "series_support": {
+            "stm32c0x": "supported",
+            "stm32c5x": "supported",
+            "stm32f0x": "supported",
+            "stm32f1x": "supported",
+            "stm32f2x": "supported",
+            "stm32f3x": "supported",
+            "stm32f4x": "supported",
+            "stm32f7x": "supported",
+            "stm32g0x": "supported",
+            "stm32g4x": "supported",
+            "stm32g5x": "supported",
+            "stm32h5x": "supported",
+            "stm32h7px": "supported",
+            "stm32h7rsx": "supported",
+            "stm32h7x": "supported",
+            "stm32l0x": "supported",
+            "stm32l1x": "supported",
+            "stm32l4x": "supported",
+            "stm32l5x": "supported",
+            "stm32mp13x": "supported",
+            "stm32mp1x": "supported",
+            "stm32mp2x": "supported",
+            "stm32n6x": "supported",
+            "stm32u0x": "supported",
+            "stm32u3x": "supported",
+            "stm32u5x": "supported",
+            "stm32wb0x": "supported",
+            "stm32wbax": "supported",
+            "stm32wbx": "supported",
+            "stm32wl3x": "supported",
+            "stm32wlx": "supported"
+          }
+        }
+      ]
+    },
+    {
+      "group": "timing",
+      "name": "qdec",
+      "baseline": false,
+      "source": "devicetree",
+      "section": "hardware",
+      "apis": [
+        {
+          "compatible": "st,stm32-qdec",
+          "title": "",
+          "binding_path": "dts/bindings/sensor/st,stm32-qdec.yaml",
+          "driver_paths": [
+            "drivers/sensor/st/qdec_stm32/qdec_stm32.c"
+          ],
+          "series_support": {
+            "stm32c0x": "supported",
+            "stm32c5x": "supported",
+            "stm32f0x": "supported",
+            "stm32f1x": "supported",
+            "stm32f2x": "supported",
+            "stm32f3x": "supported",
+            "stm32f4x": "supported",
+            "stm32f7x": "supported",
+            "stm32g0x": "supported",
+            "stm32g4x": "supported",
+            "stm32g5x": "supported",
+            "stm32h5x": "supported",
+            "stm32h7px": "supported",
+            "stm32h7rsx": "supported",
+            "stm32h7x": "supported",
+            "stm32l0x": "supported",
+            "stm32l1x": "supported",
+            "stm32l4x": "supported",
+            "stm32l5x": "supported",
+            "stm32mp13x": "supported",
+            "stm32mp1x": "not_ported",
+            "stm32mp2x": "not_ported",
+            "stm32n6x": "supported",
+            "stm32u0x": "supported",
+            "stm32u3x": "supported",
+            "stm32u5x": "supported",
+            "stm32wb0x": "supported",
+            "stm32wbax": "supported",
+            "stm32wbx": "supported",
+            "stm32wl3x": "supported",
+            "stm32wlx": "supported"
+          }
+        }
+      ]
+    },
+    {
+      "group": "timing",
       "name": "rtc",
       "baseline": false,
       "source": "devicetree",
@@ -10423,7 +10432,7 @@
       ]
     },
     {
-      "group": "system",
+      "group": "timing",
       "name": "timer",
       "baseline": false,
       "source": "devicetree",
@@ -10590,7 +10599,7 @@
       ]
     },
     {
-      "group": "system",
+      "group": "timing",
       "name": "watchdog",
       "baseline": false,
       "source": "devicetree",
