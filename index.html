@@ -47,12 +47,23 @@
       and Zephyr devicetree is automated via a curated IP lookup table and
       may not be 100% accurate. Treat it as a hint, not a certified spec.
     </p>
-    <span class="legend">
-      <span class="legend-item"><span class="legend-swatch cell-supported"></span>supported</span>
-      <span class="legend-item"><span class="legend-swatch cell-not-ported"></span>not ported</span>
-      <span class="legend-item"><span class="legend-swatch cell-absent"></span>not present</span>
-    </span>
-    <div id="table-container"></div>
+    <div class="legend-wrap">
+      <span class="legend">
+        <span class="legend-item">
+          <span class="legend-swatch cell-supported">&#x2713;</span>
+          HW supported in current Zephyr version
+        </span>
+        <span class="legend-item">
+          <span class="legend-swatch cell-not-ported">&#x25cf;</span>
+          HW available but not ported
+        </span>
+        <span class="legend-item">
+          <span class="legend-swatch cell-absent"></span>
+          No HW
+        </span>
+      </span>
+      <div id="table-container"></div>
+    </div>
   </section>
 </main>
 
