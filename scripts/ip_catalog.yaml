@@ -86,12 +86,12 @@ ips:
   otp: {categories: ["security/otp"]}
   crc: {categories: ["security/crc"]}
 
-  tim: {categories: ["system/timer", "system/pwm", "system/counter"]}
-  lptim: {categories: ["system/timer", "system/pwm", "system/counter"]}
-  hrtim: {categories: ["system/pwm"]}
-  rtc: {categories: ["system/rtc"]}
-  iwdg: {categories: ["system/watchdog"]}
-  wwdg: {categories: ["system/watchdog"]}
+  tim: {categories: ["timing/timer", "timing/pwm", "timing/counter", "timing/qdec"], notes: "Quadrature decoding (qdec) is a TIM encoder mode, not a separate IP."}
+  lptim: {categories: ["timing/timer", "timing/pwm", "timing/counter"]}
+  hrtim: {categories: ["timing/pwm"]}
+  rtc: {categories: ["timing/rtc"]}
+  iwdg: {categories: ["timing/watchdog"]}
+  wwdg: {categories: ["timing/watchdog"]}
   dma: {categories: ["system/dma"]}
   bdma: {categories: ["system/dma"]}
   dmamux: {categories: ["system/dma"]}

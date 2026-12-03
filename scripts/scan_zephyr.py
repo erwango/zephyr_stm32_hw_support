@@ -71,11 +71,16 @@ CATEGORY_GROUPS: dict[str, str] = {
     "pinctrl": "system",
     "dma": "system",
     "regulator": "system",
-    "timer": "system",
-    "counter": "system",
-    "rtc": "system",
-    "watchdog": "system",
-    "pwm": "system",
+    # timing: timer-derived peripherals, split out of "system" so they are
+    # discoverable as their own cluster instead of buried among unrelated
+    # core-enablement categories. "qdec" is NOT listed here: it lives under
+    # dts/bindings/sensor/, not its own directory, so it is reclassified via
+    # COMPATIBLE_OVERRIDES below instead.
+    "timer": "timing",
+    "counter": "timing",
+    "rtc": "timing",
+    "watchdog": "timing",
+    "pwm": "timing",
     # security: crypto accelerators, RNG/TRNG, integrity/CRC, OTP key storage
     "rng": "security",
     "crypto": "security",
@@ -161,6 +166,20 @@ CATEGORY_OVERRIDES: dict[str, tuple[str, str]] = {
     "xspi": ("memory", "serial-memory-controllers"),
     "mspi": ("memory", "serial-memory-controllers"),
     "misc": ("misc", "misc"),
+}
+
+# Per-compatible (group, category) overrides, applied before
+# CATEGORY_OVERRIDES/CATEGORY_GROUPS. CATEGORY_OVERRIDES reclassifies a
+# whole dts/bindings/<dir>/ directory; this instead reclassifies a single
+# compatible, needed when one directory mixes compatibles that belong in
+# different dashboard categories.
+# - "st,stm32-qdec": filed under dts/bindings/sensor/ alongside genuine
+#   on-chip sensors (vref/vbat/temp/...), but a quadrature decoder is a
+#   general-purpose timer run in encoder mode, not a physical sensor IP of
+#   its own (see the binding: it is just a general-purpose TIM child node).
+#   Grouped with the other timer-derived "timing" categories instead.
+COMPATIBLE_OVERRIDES: dict[str, tuple[str, str]] = {
+    "st,stm32-qdec": ("timing", "qdec"),
 }
 
 # Categories that are mandatory baseline requirements for any upstream SoC
@@ -485,7 +504,9 @@ def build_report(
         if binding["compatible"] not in all_declared_compatibles:
             continue
         raw_category = binding["category"]
-        if raw_category in CATEGORY_OVERRIDES:
+        if binding["compatible"] in COMPATIBLE_OVERRIDES:
+            group, category = COMPATIBLE_OVERRIDES[binding["compatible"]]
+        elif raw_category in CATEGORY_OVERRIDES:
             group, category = CATEGORY_OVERRIDES[raw_category]
         else:
             category = raw_category
