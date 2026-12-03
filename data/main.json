@@ -1,8 +1,8 @@
 {
   "ref": "main",
-  "zephyr_commit": "53892211b7071547e83b147ae385646d4c5a6392",
+  "zephyr_commit": "df7ac29b3886d29eacd0975e16e9c84187534c20",
   "hal_stm32_commit": "3670b901d32d097c8c1f8de86d838c1823f2acb3",
-  "generated_at": "2026-12-02T11:27:23Z",
+  "generated_at": "2026-12-03T04:26:43Z",
   "series": [
     {
       "name": "stm32c0x",
@@ -1391,6 +1391,24 @@
         "m55"
       ],
       "socs": [
+        {
+          "name": "stm32n645xx",
+          "cores": [
+            "m55"
+          ]
+        },
+        {
+          "name": "stm32n647xx",
+          "cores": [
+            "m55"
+          ]
+        },
+        {
+          "name": "stm32n655xx",
+          "cores": [
+            "m55"
+          ]
+        },
         {
           "name": "stm32n657xx",
           "cores": [
@@ -4758,7 +4776,7 @@
             "stm32h7x": "not_available",
             "stm32l0x": "not_available",
             "stm32l1x": "not_available",
-            "stm32l4x": "not_available",
+            "stm32l4x": "supported",
             "stm32l5x": "supported",
             "stm32mp13x": "not_available",
             "stm32mp1x": "not_available",
@@ -9427,7 +9445,7 @@
             "stm32g4x": "not_ported",
             "stm32g5x": "supported",
             "stm32h5x": "supported",
-            "stm32h7px": "not_ported",
+            "stm32h7px": "supported",
             "stm32h7rsx": "supported",
             "stm32h7x": "not_ported",
             "stm32l0x": "not_ported",
