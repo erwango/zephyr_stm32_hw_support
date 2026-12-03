@@ -2,7 +2,7 @@
   "ref": "main",
   "zephyr_commit": "df7ac29b3886d29eacd0975e16e9c84187534c20",
   "hal_stm32_commit": "3670b901d32d097c8c1f8de86d838c1823f2acb3",
-  "generated_at": "2026-12-03T04:26:43Z",
+  "generated_at": "2026-12-03T09:51:20Z",
   "series": [
     {
       "name": "stm32c0x",
@@ -4919,56 +4919,6 @@
     },
     {
       "group": "memory",
-      "name": "mspi",
-      "baseline": false,
-      "source": "devicetree",
-      "section": "hardware",
-      "apis": [
-        {
-          "compatible": "st,stm32-xspi-controller",
-          "title": "",
-          "binding_path": "dts/bindings/mspi/st,stm32-xspi-controller.yaml",
-          "driver_paths": [
-            "drivers/mspi/mspi_stm32_xspi.c"
-          ],
-          "series_support": {
-            "stm32c0x": "absent",
-            "stm32c5x": "supported",
-            "stm32f0x": "absent",
-            "stm32f1x": "absent",
-            "stm32f2x": "absent",
-            "stm32f3x": "absent",
-            "stm32f4x": "absent",
-            "stm32f7x": "absent",
-            "stm32g0x": "absent",
-            "stm32g4x": "absent",
-            "stm32g5x": "absent",
-            "stm32h5x": "absent",
-            "stm32h7px": "absent",
-            "stm32h7rsx": "absent",
-            "stm32h7x": "absent",
-            "stm32l0x": "absent",
-            "stm32l1x": "absent",
-            "stm32l4x": "absent",
-            "stm32l5x": "absent",
-            "stm32mp13x": "absent",
-            "stm32mp1x": "absent",
-            "stm32mp2x": "absent",
-            "stm32n6x": "absent",
-            "stm32u0x": "absent",
-            "stm32u3x": "supported",
-            "stm32u5x": "absent",
-            "stm32wb0x": "absent",
-            "stm32wbax": "absent",
-            "stm32wbx": "absent",
-            "stm32wl3x": "absent",
-            "stm32wlx": "absent"
-          }
-        }
-      ]
-    },
-    {
-      "group": "memory",
       "name": "mtd",
       "baseline": false,
       "source": "devicetree",
@@ -5187,7 +5137,7 @@
     },
     {
       "group": "memory",
-      "name": "xspi",
+      "name": "serial-memory-controllers",
       "baseline": false,
       "source": "devicetree",
       "section": "hardware",
@@ -5302,6 +5252,47 @@
             "stm32u0x": "not_available",
             "stm32u3x": "not_ported",
             "stm32u5x": "supported",
+            "stm32wb0x": "not_available",
+            "stm32wbax": "not_ported",
+            "stm32wbx": "not_ported",
+            "stm32wl3x": "not_available",
+            "stm32wlx": "not_available"
+          }
+        },
+        {
+          "compatible": "st,stm32-xspi-controller",
+          "title": "",
+          "binding_path": "dts/bindings/mspi/st,stm32-xspi-controller.yaml",
+          "driver_paths": [
+            "drivers/mspi/mspi_stm32_xspi.c"
+          ],
+          "series_support": {
+            "stm32c0x": "not_available",
+            "stm32c5x": "supported",
+            "stm32f0x": "not_available",
+            "stm32f1x": "not_available",
+            "stm32f2x": "not_available",
+            "stm32f3x": "not_available",
+            "stm32f4x": "not_ported",
+            "stm32f7x": "not_ported",
+            "stm32g0x": "not_available",
+            "stm32g4x": "not_ported",
+            "stm32g5x": "not_ported",
+            "stm32h5x": "not_ported",
+            "stm32h7px": "not_ported",
+            "stm32h7rsx": "not_ported",
+            "stm32h7x": "not_ported",
+            "stm32l0x": "not_available",
+            "stm32l1x": "not_available",
+            "stm32l4x": "not_ported",
+            "stm32l5x": "not_ported",
+            "stm32mp13x": "not_ported",
+            "stm32mp1x": "not_ported",
+            "stm32mp2x": "not_ported",
+            "stm32n6x": "not_ported",
+            "stm32u0x": "not_available",
+            "stm32u3x": "supported",
+            "stm32u5x": "not_ported",
             "stm32wb0x": "not_available",
             "stm32wbax": "not_ported",
             "stm32wbx": "not_ported",
