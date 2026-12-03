@@ -106,10 +106,6 @@ CATEGORY_GROUPS: dict[str, str] = {
     "flash_controller": "memory",
     "mtd": "memory",
     "memory-controllers": "memory",
-    "ospi": "memory",
-    "qspi": "memory",
-    "xspi": "memory",
-    "mspi": "memory",
     "sdhc": "memory",
     "arm": "memory",
     # analog / mixed-signal
@@ -131,14 +127,18 @@ CATEGORY_GROUPS: dict[str, str] = {
 # - "phy": all current st,stm32* phy bindings are USB HS PHY controllers, so
 #   they are folded into the "usb" category rather than kept as a separate
 #   one-off "phy" category.
-# - "ospi"/"qspi": folded into the "xspi" category since they're the same
-#   underlying octo/quad-SPI-capable controller family as xspi (just older
-#   per-width binding directories); grouping them avoids splitting one
-#   peripheral's coverage across 3 near-identical rows. "mspi" is NOT
-#   included here: despite living under the same dts/bindings/mspi/
-#   directory as some xspi-ish bindings, it's a distinct, newer
-#   multi-SPI-protocol abstraction, not just another xspi/qspi/ospi width
-#   variant.
+# - "ospi"/"qspi"/"xspi"/"mspi": folded into one "serial-memory-controllers"
+#   category. All four are the same family of octo/quad/multi-SPI-capable
+#   controllers for external serial memories (flash, PSRAM); "ospi"/"qspi"
+#   are older per-width binding directories, "xspi" is the newer unified
+#   one, and "mspi" is the newest generic multi-SPI-protocol binding
+#   directory, which on STM32 so far only wraps that same xspi/ospi/qspi
+#   silicon. Keeping them apart would split one peripheral's coverage
+#   across up to 4 near-identical rows; it would also leave "xspi" vs.
+#   "mspi" read by a dashboard visitor as two different peripherals
+#   instead of two devicetree binding styles for the same one. Distinct
+#   from the "memory-controllers" category, which covers parallel-bus
+#   (FMC/FSMC) external memory controllers, not serial ones.
 # - "misc": the few bindings genuinely filed under dts/bindings/misc/ (e.g.
 #   NPU, RAM config) are bucketed into their own dedicated "misc"
 #   group/category. Unlike an earlier version of this script, a compatible
@@ -156,8 +156,10 @@ CATEGORY_GROUPS: dict[str, str] = {
 #   "not_ported" for every other misc/misc binding too.
 CATEGORY_OVERRIDES: dict[str, tuple[str, str]] = {
     "phy": ("communication", "usb"),
-    "ospi": ("memory", "xspi"),
-    "qspi": ("memory", "xspi"),
+    "ospi": ("memory", "serial-memory-controllers"),
+    "qspi": ("memory", "serial-memory-controllers"),
+    "xspi": ("memory", "serial-memory-controllers"),
+    "mspi": ("memory", "serial-memory-controllers"),
     "misc": ("misc", "misc"),
 }
 

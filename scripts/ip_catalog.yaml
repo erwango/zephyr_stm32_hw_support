@@ -69,9 +69,9 @@ ips:
   sdmmc: {categories: ["memory/sdhc"]}
   sd: {categories: ["memory/sdhc"]}
   mmc: {categories: ["memory/sdhc"]}
-  qspi: {categories: ["memory/xspi"]}
-  ospi: {categories: ["memory/xspi"]}
-  xspi: {categories: ["memory/xspi"]}
+  qspi: {categories: ["memory/serial-memory-controllers"]}
+  ospi: {categories: ["memory/serial-memory-controllers"]}
+  xspi: {categories: ["memory/serial-memory-controllers"]}
   fmc: {categories: ["memory/memory-controllers"]}
   fsmc: {categories: ["memory/memory-controllers"]}
   nand: {categories: ["memory/mtd"]}
