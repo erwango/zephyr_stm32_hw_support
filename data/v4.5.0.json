@@ -5764,45 +5764,6 @@
           }
         },
         {
-          "compatible": "st,stm32-hash",
-          "title": "STM32 HASH Processor",
-          "binding_path": "dts/bindings/crypto/st,stm32-hash.yaml",
-          "driver_paths": [
-            "drivers/crypto/crypto_stm32_hash.c"
-          ],
-          "series_support": {
-            "stm32c0x": "absent",
-            "stm32c5x": "supported",
-            "stm32f0x": "absent",
-            "stm32f1x": "absent",
-            "stm32f2x": "absent",
-            "stm32f3x": "absent",
-            "stm32f4x": "supported",
-            "stm32f7x": "supported",
-            "stm32g0x": "absent",
-            "stm32g4x": "absent",
-            "stm32h5x": "supported",
-            "stm32h7rsx": "supported",
-            "stm32h7x": "supported",
-            "stm32l0x": "absent",
-            "stm32l1x": "absent",
-            "stm32l4x": "supported",
-            "stm32l5x": "supported",
-            "stm32mp13x": "supported",
-            "stm32mp1x": "absent",
-            "stm32mp2x": "absent",
-            "stm32n6x": "supported",
-            "stm32u0x": "absent",
-            "stm32u3x": "supported",
-            "stm32u5x": "supported",
-            "stm32wb0x": "absent",
-            "stm32wbax": "supported",
-            "stm32wbx": "absent",
-            "stm32wl3x": "absent",
-            "stm32wlx": "absent"
-          }
-        },
-        {
           "compatible": "st,stm32l4-aes",
           "title": "",
           "binding_path": "dts/bindings/crypto/st,stm32l4-aes.yaml",
@@ -5869,6 +5830,54 @@
             "stm32u0x": "absent",
             "stm32u3x": "absent",
             "stm32u5x": "absent",
+            "stm32wb0x": "absent",
+            "stm32wbax": "supported",
+            "stm32wbx": "absent",
+            "stm32wl3x": "absent",
+            "stm32wlx": "absent"
+          }
+        }
+      ]
+    },
+    {
+      "group": "security",
+      "name": "hash",
+      "baseline": false,
+      "source": "devicetree",
+      "section": "hardware",
+      "apis": [
+        {
+          "compatible": "st,stm32-hash",
+          "title": "STM32 HASH Processor",
+          "binding_path": "dts/bindings/crypto/st,stm32-hash.yaml",
+          "driver_paths": [
+            "drivers/crypto/crypto_stm32_hash.c"
+          ],
+          "series_support": {
+            "stm32c0x": "absent",
+            "stm32c5x": "supported",
+            "stm32f0x": "absent",
+            "stm32f1x": "absent",
+            "stm32f2x": "absent",
+            "stm32f3x": "absent",
+            "stm32f4x": "supported",
+            "stm32f7x": "supported",
+            "stm32g0x": "absent",
+            "stm32g4x": "absent",
+            "stm32h5x": "supported",
+            "stm32h7rsx": "supported",
+            "stm32h7x": "supported",
+            "stm32l0x": "absent",
+            "stm32l1x": "absent",
+            "stm32l4x": "supported",
+            "stm32l5x": "supported",
+            "stm32mp13x": "supported",
+            "stm32mp1x": "absent",
+            "stm32mp2x": "absent",
+            "stm32n6x": "supported",
+            "stm32u0x": "absent",
+            "stm32u3x": "supported",
+            "stm32u5x": "supported",
             "stm32wb0x": "absent",
             "stm32wbax": "supported",
             "stm32wbx": "absent",

@@ -80,7 +80,7 @@ ips:
   rng: {categories: ["security/rng"]}
   cryp: {categories: ["security/crypto"]}
   aes: {categories: ["security/crypto"]}
-  hash: {categories: ["security/crypto"]}
+  hash: {categories: ["security/hash"]}
   pka: {categories: ["security/crypto"]}
   bsec: {categories: ["security/otp"], notes: "Boot and security (OTP fuses)."}
   otp: {categories: ["security/otp"]}

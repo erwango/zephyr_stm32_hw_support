@@ -81,9 +81,11 @@ CATEGORY_GROUPS: dict[str, str] = {
     "rtc": "timing",
     "watchdog": "timing",
     "pwm": "timing",
-    # security: crypto accelerators, RNG/TRNG, integrity/CRC, OTP key storage
+    # security: crypto accelerators, hash engines, RNG/TRNG, integrity/CRC,
+    # OTP key storage
     "rng": "security",
     "crypto": "security",
+    "hash": "security",
     "crc": "security",
     "otp": "security",
     # communication
@@ -178,8 +180,11 @@ CATEGORY_OVERRIDES: dict[str, tuple[str, str]] = {
 #   general-purpose timer run in encoder mode, not a physical sensor IP of
 #   its own (see the binding: it is just a general-purpose TIM child node).
 #   Grouped with the other timer-derived "timing" categories instead.
+# - "st,stm32-hash": filed under dts/bindings/crypto/, but reported as its
+#   own category to distinguish it from cryptographic accelerators.
 COMPATIBLE_OVERRIDES: dict[str, tuple[str, str]] = {
     "st,stm32-qdec": ("timing", "qdec"),
+    "st,stm32-hash": ("security", "hash"),
 }
 
 # Categories that are mandatory baseline requirements for any upstream SoC
