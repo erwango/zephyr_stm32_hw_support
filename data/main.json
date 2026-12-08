@@ -1,8 +1,8 @@
 {
   "ref": "main",
-  "zephyr_commit": "67b313f1ad516fae96d89b17e57ba08eed15b1cf",
+  "zephyr_commit": "8b1b6814f2457bc089dd8e00f57e2f7407075262",
   "hal_stm32_commit": "f52f2737a2ecfed00dfff632b97b285c921fbb74",
-  "generated_at": "2026-12-08T16:04:24Z",
+  "generated_at": "2026-12-08T23:51:00Z",
   "series": [
     {
       "name": "stm32c0x",
@@ -1457,6 +1457,12 @@
         },
         {
           "name": "stm32u385xx",
+          "cores": [
+            "m33"
+          ]
+        },
+        {
+          "name": "stm32u3b5xx",
           "cores": [
             "m33"
           ]
