@@ -4,6 +4,7 @@ const GITHUB_BLOB_BASE = "https://github.com/zephyrproject-rtos/zephyr/blob/";
 const ZEPHYR_DOCS_BASE = "https://docs.zephyrproject.org/";
 const ST_SERIES_BASE = "https://www.st.com/en/microcontrollers-microprocessors/";
 const BINDINGS_PREFIX = "dts/bindings/";
+const BOARD_CATALOG_URL = `${ZEPHYR_DOCS_BASE}latest/boards/index.html#soc=`;
 
 const state = {
   manifest: [],
@@ -238,7 +239,7 @@ function matchesFilter(category, api, needle) {
 
 // ---------------------------------------------------------------------
 // Series (Core x Series pivot: rows are Cortex cores, columns are series,
-// cells show the SoC count; click a cell to expand its SoC list). Rendered
+// cells show SoC and board counts; click a cell to expand its SoC list). Rendered
 // as the lead block of the combined table below, ahead of a divider row,
 // so its series columns line up with the API coverage grid's.
 // ---------------------------------------------------------------------
@@ -247,6 +248,24 @@ function matchesFilter(category, api, needle) {
 // Category, API and, when stats are on, Ported %.
 function metaColCount() {
   return 3 + (state.showStats ? 1 : 0);
+}
+
+function countBoards(socs) {
+  if (!socs.every((soc) => Array.isArray(soc.boards))) return null;
+  return new Set(socs.flatMap((soc) => soc.boards)).size;
+}
+
+function appendBoardCount(parent, socs) {
+  const count = countBoards(socs);
+  parent.appendChild(document.createTextNode(" ("));
+  if (count === null) {
+    parent.appendChild(document.createTextNode("\u2013"));
+  } else {
+    const names = socs.map((soc) => soc.name).join(",");
+    parent.appendChild(link(`${BOARD_CATALOG_URL}${encodeURIComponent(names)}`, String(count),
+      `Boards for ${names}`));
+  }
+  parent.appendChild(document.createTextNode(")"));
 }
 
 function buildSeriesRows(report, series, cols) {
@@ -274,11 +293,12 @@ function buildSeriesRows(report, series, cols) {
       const td = document.createElement("td");
       const socsWithCore = s.socs.filter((soc) => soc.cores.includes(core));
       if (socsWithCore.length > 0) {
+        const boardCount = countBoards(socsWithCore);
         const key = `${core}::${s.name}`;
         const expanded = state.expandedSeries.has(key);
         td.className = "series-cell" + (expanded ? " series-cell-expanded" : "");
-        td.textContent = String(socsWithCore.length);
-        td.title = `${s.name}: click to ${expanded ? "hide" : "show"} SoC list`;
+        td.textContent = `${socsWithCore.length}(${boardCount === null ? "\u2013" : boardCount})`;
+        td.title = `${s.name}: SoCs (boards); click to ${expanded ? "hide" : "show"} SoC list`;
         td.addEventListener("click", () => {
           if (state.expandedSeries.has(key)) {
             state.expandedSeries.delete(key);
@@ -302,9 +322,15 @@ function buildSeriesRows(report, series, cols) {
       const td = document.createElement("td");
       td.colSpan = cols + series.length;
       const label = document.createElement("strong");
-      label.textContent = `${s.name}: `;
+      label.appendChild(document.createTextNode(s.name));
+      appendBoardCount(label, socs);
+      label.appendChild(document.createTextNode(": "));
       td.appendChild(label);
-      td.appendChild(document.createTextNode(socs.map((soc) => soc.name).join(", ")));
+      socs.forEach((soc, index) => {
+        if (index > 0) td.appendChild(document.createTextNode(", "));
+        td.appendChild(document.createTextNode(soc.name));
+        appendBoardCount(td, [soc]);
+      });
       detailRow.appendChild(td);
       rows.push(detailRow);
     }
@@ -578,7 +604,7 @@ function renderTable(report, filter) {
   const tbody = document.createElement("tbody");
   const fullWidth = cols + series.length;
 
-  tbody.appendChild(buildSectionTitleRow(fullWidth, "SoC coverage", buildSocCountBadge(report)));
+  tbody.appendChild(buildSectionTitleRow(fullWidth, "SoC (Boards) Coverage", buildSocCountBadge(report)));
   for (const row of buildSeriesRows(report, seriesObjs, cols)) {
     tbody.appendChild(row);
   }

@@ -335,6 +335,23 @@ def load_series_catalog(zephyr_root: Path) -> list[dict]:
     return series
 
 
+def load_boards_by_soc(zephyr_root: Path) -> dict[str, list[str]]:
+    """Map each SoC to distinct board names, as in Zephyr's board catalog."""
+    boards_by_soc: dict[str, set[str]] = {}
+    boards_root = zephyr_root / "boards"
+    if not boards_root.is_dir():
+        raise FileNotFoundError(f"Board directory not found: {boards_root}")
+    for board_yml in boards_root.rglob("board.yml"):
+        data = yaml.safe_load(board_yml.read_text())
+        boards = data["boards"] if "boards" in data else [data["board"]]
+        for board in boards:
+            if "extend" in board:
+                continue
+            for soc in board["socs"]:
+                boards_by_soc.setdefault(soc["name"], set()).add(board["name"])
+    return {soc: sorted(boards) for soc, boards in boards_by_soc.items()}
+
+
 def scan_series_dts(zephyr_root: Path, dts_dir: str) -> tuple[set[str], set[str], set[str]]:
     """Return (declared_compatibles, core_names, power_state_names) for
     dts/arm/st/<dts_dir>."""
@@ -422,6 +439,7 @@ def build_report(
 ) -> dict:
     commit = run_git(["rev-parse", "HEAD"], zephyr_root)
     series_catalog = load_series_catalog(zephyr_root)
+    boards_by_soc = load_boards_by_soc(zephyr_root)
 
     series_out = []
     declared_by_series: dict[str, set[str]] = {}
@@ -453,7 +471,11 @@ def build_report(
         default_cores = sorted(scanned_cores - exclusive_cores)
 
         socs_out = [
-            {"name": soc["name"], "cores": soc["cores"] or default_cores}
+            {
+                "name": soc["name"],
+                "cores": soc["cores"] or default_cores,
+                "boards": boards_by_soc.get(soc["name"], []),
+            }
             for soc in entry["socs"]
         ]
         series_out.append({"name": name, "cores": sorted(scanned_cores), "socs": socs_out})

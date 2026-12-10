@@ -14,36 +14,50 @@
           "name": "stm32c011xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "stm32c0116_dk"
           ]
         },
         {
           "name": "stm32c031xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "nucleo_c031c6"
           ]
         },
         {
           "name": "stm32c051xx",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32c071xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "nucleo_c071rb"
           ]
         },
         {
           "name": "stm32c091xx",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32c092xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "nucleo_c092rc"
           ]
         }
       ]
@@ -58,54 +72,70 @@
           "name": "stm32c531xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32c532xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32c542xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_c542rc"
           ]
         },
         {
           "name": "stm32c551xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32c552xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32c562xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_c562re"
           ]
         },
         {
           "name": "stm32c591xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32c593xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32c5a3xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_c5a3zg",
+            "xiao_stm32c5"
           ]
         }
       ]
@@ -120,73 +150,112 @@
           "name": "stm32f030x4",
           "cores": [
             "m0"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32f030x6",
           "cores": [
             "m0"
+          ],
+          "boards": [
+            "stm32f030_demo"
           ]
         },
         {
           "name": "stm32f030x8",
           "cores": [
             "m0"
+          ],
+          "boards": [
+            "nucleo_f030r8"
           ]
         },
         {
           "name": "stm32f030xc",
           "cores": [
             "m0"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32f031x6",
           "cores": [
             "m0"
+          ],
+          "boards": [
+            "nucleo_f031k6"
           ]
         },
         {
           "name": "stm32f042x6",
           "cores": [
             "m0"
+          ],
+          "boards": [
+            "nucleo_f042k6"
           ]
         },
         {
           "name": "stm32f051x8",
           "cores": [
             "m0"
+          ],
+          "boards": [
+            "stm32f0_disco"
           ]
         },
         {
           "name": "stm32f070xb",
           "cores": [
             "m0"
+          ],
+          "boards": [
+            "legend",
+            "nucleo_f070rb"
           ]
         },
         {
           "name": "stm32f072x8",
           "cores": [
             "m0"
+          ],
+          "boards": [
+            "mks_canable_v10"
           ]
         },
         {
           "name": "stm32f072xb",
           "cores": [
             "m0"
+          ],
+          "boards": [
+            "candlelight",
+            "fs_i6s",
+            "nucleo_f072rb",
+            "rh02",
+            "stm32f072_eval",
+            "stm32f072b_disco",
+            "ucan",
+            "usbcan_iso"
           ]
         },
         {
           "name": "stm32f091xc",
           "cores": [
             "m0"
+          ],
+          "boards": [
+            "nucleo_f091rc",
+            "stg_800"
           ]
         },
         {
           "name": "stm32f098xx",
           "cores": [
             "m0"
-          ]
+          ],
+          "boards": []
         }
       ]
     },
@@ -200,54 +269,81 @@
           "name": "stm32f100xb",
           "cores": [
             "m3"
+          ],
+          "boards": [
+            "stm32vl_disco"
           ]
         },
         {
           "name": "stm32f100xe",
           "cores": [
             "m3"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32f103x6",
           "cores": [
             "m3"
+          ],
+          "boards": [
+            "stm32_min_dev"
           ]
         },
         {
           "name": "stm32f103x8",
           "cores": [
             "m3"
+          ],
+          "boards": [
+            "e80_900mbl_01",
+            "stm32_min_dev"
           ]
         },
         {
           "name": "stm32f103xb",
           "cores": [
             "m3"
+          ],
+          "boards": [
+            "nucleo_f103rb",
+            "olimex_stm32_h103",
+            "olimexino_stm32",
+            "stm32_debug_probe"
           ]
         },
         {
           "name": "stm32f103xe",
           "cores": [
             "m3"
+          ],
+          "boards": [
+            "stm32f103_mini",
+            "waveshare_open103z"
           ]
         },
         {
           "name": "stm32f105xb",
           "cores": [
             "m3"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32f105xc",
           "cores": [
             "m3"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32f107xc",
           "cores": [
             "m3"
+          ],
+          "boards": [
+            "stm3210c_eval",
+            "stm32_micrium"
           ]
         }
       ]
@@ -262,12 +358,16 @@
           "name": "stm32f205xx",
           "cores": [
             "m3"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32f207xx",
           "cores": [
             "m3"
+          ],
+          "boards": [
+            "nucleo_f207zg"
           ]
         }
       ]
@@ -282,48 +382,71 @@
           "name": "stm32f302x8",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "nucleo_f302r8"
           ]
         },
         {
           "name": "stm32f302xc",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "stm32f3_seco_d23"
           ]
         },
         {
           "name": "stm32f303x8",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "nucleo_f303k8"
           ]
         },
         {
           "name": "stm32f303xb",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32f303xc",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "fastbit_stm32_nano",
+            "stm32f3_disco"
           ]
         },
         {
           "name": "stm32f303xe",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "nucleo_f303re"
           ]
         },
         {
           "name": "stm32f334x8",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "nucleo_f334r8"
           ]
         },
         {
           "name": "stm32f373xc",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "stm32373c_eval"
           ]
         }
       ]
@@ -338,139 +461,226 @@
           "name": "stm32f401xb",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32f401xc",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "blackpill_f401cc",
+            "steval_fcu001v1",
+            "stm32f401_mini"
           ]
         },
         {
           "name": "stm32f401xd",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "crd40l26",
+            "crd40l50"
           ]
         },
         {
           "name": "stm32f401xe",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "96b_carbon",
+            "blackpill_f401ce",
+            "nucleo_f401re"
           ]
         },
         {
           "name": "stm32f405xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "adafruit_feather_stm32f405",
+            "olimex_stm32_h405",
+            "olimex_stm32_p405",
+            "st25dv_mb1283_disco",
+            "weact_stm32f405_core"
           ]
         },
         {
           "name": "stm32f407xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "black_f407ve",
+            "black_f407zg_pro",
+            "jz_f407vet6",
+            "mikroe_clicker_2",
+            "olimex_stm32_e407",
+            "olimex_stm32_h407",
+            "segger_trb_stm32f407",
+            "stm32f4_disco"
           ]
         },
         {
           "name": "stm32f410rx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "nucleo_f410rb"
           ]
         },
         {
           "name": "stm32f411xe",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "96b_neonkey",
+            "blackpill_f411ce",
+            "nucleo_f411re",
+            "stm32f411e_disco"
           ]
         },
         {
           "name": "stm32f412cx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "96b_argonkey",
+            "google_dragonclaw"
           ]
         },
         {
           "name": "stm32f412rx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "az3166_iotdevkit"
           ]
         },
         {
           "name": "stm32f412vx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32f412zx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "nucleo_f412zg",
+            "stm32f412g_disco"
           ]
         },
         {
           "name": "stm32f413xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "nucleo_f413zh",
+            "stm32f413h_disco"
           ]
         },
         {
           "name": "stm32f415xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "mikroe_mini_m4_for_stm32",
+            "mikroe_stm32_m4_clicker"
           ]
         },
         {
           "name": "stm32f417xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32f423xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32f427xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "96b_aerocore2",
+            "mikroe_quail"
           ]
         },
         {
           "name": "stm32f429xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "nucleo_f429zi",
+            "stm32f429i_disc1",
+            "stm32f429ii_aca"
           ]
         },
         {
           "name": "stm32f437xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32f439xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "nucleo_f439zi"
           ]
         },
         {
           "name": "stm32f446xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "96b_stm32_sensor_mez",
+            "nucleo_f446re",
+            "nucleo_f446ze",
+            "weact_stm32f446_core"
           ]
         },
         {
           "name": "stm32f469xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "adi_sdp_k1",
+            "stm32f469i_disco"
           ]
         },
         {
           "name": "stm32f479xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         }
       ]
     },
@@ -484,67 +694,95 @@
           "name": "stm32f722xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "nucleo_f722ze"
           ]
         },
         {
           "name": "stm32f723xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "stm32f723e_disco"
           ]
         },
         {
           "name": "stm32f730xx",
           "cores": [
             "m7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32f745xx",
           "cores": [
             "m7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32f746xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "nucleo_f746zg",
+            "stm32f746g_disco"
           ]
         },
         {
           "name": "stm32f750xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "stm32f7508_dk"
           ]
         },
         {
           "name": "stm32f756xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "nucleo_f756zg"
           ]
         },
         {
           "name": "stm32f765xx",
           "cores": [
             "m7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32f767xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "nucleo_f767zi"
           ]
         },
         {
           "name": "stm32f769xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "emsbc_neon_cm7",
+            "stm32f769i_disco",
+            "stm32f769i_eval"
           ]
         },
         {
           "name": "stm32f777xx",
           "cores": [
             "m7"
-          ]
+          ],
+          "boards": []
         }
       ]
     },
@@ -558,73 +796,103 @@
           "name": "stm32g030xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "weact_stm32g030_core"
           ]
         },
         {
           "name": "stm32g031xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "nucleo_g031k8",
+            "stm32g0316_disco"
           ]
         },
         {
           "name": "stm32g041xx",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32g050xx",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32g051xx",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32g061xx",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32g070xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "nucleo_g070rb"
           ]
         },
         {
           "name": "stm32g071xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "nucleo_g071rb",
+            "stm32g071b_disco"
           ]
         },
         {
           "name": "stm32g081xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "stm32g081b_eval"
           ]
         },
         {
           "name": "stm32g0b0xx",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32g0b1xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "candlelightfd",
+            "google_twinkie_v2",
+            "nucleo_g0b1re",
+            "usb2canfdv1",
+            "weact_stm32g0b1_core"
           ]
         },
         {
           "name": "stm32g0c1xx",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         }
       ]
     },
@@ -638,55 +906,82 @@
           "name": "stm32g431xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "dsdtech_shc31a",
+            "eurovibes_stm32g431_sertest-ng",
+            "mks_canable_v20",
+            "nucleo_g431kb",
+            "nucleo_g431rb",
+            "rh02_plus_2026",
+            "usb2canfdv2",
+            "usbcanfd_solo",
+            "weact_stm32g431_core"
           ]
         },
         {
           "name": "stm32g441xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32g471xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32g473xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "canbridge_g473",
+            "usbcanfd_dual"
           ]
         },
         {
           "name": "stm32g474xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "b_g474e_dpow1",
+            "nucleo_g474re"
           ]
         },
         {
           "name": "stm32g483xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32g484xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32g491xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "nucleo_g491re"
           ]
         },
         {
           "name": "stm32g4a1xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         }
       ]
     },
@@ -700,30 +995,37 @@
           "name": "stm32g534xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32g544xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32g553xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32g554xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32g564xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_g564re"
           ]
         }
       ]
@@ -738,60 +1040,87 @@
           "name": "stm32h503xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_h503rb",
+            "tq_h503a"
           ]
         },
         {
           "name": "stm32h523xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "blackpill_h523ce"
           ]
         },
         {
           "name": "stm32h533xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_h533re"
           ]
         },
         {
           "name": "stm32h562xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "weact_stm32h562_core"
           ]
         },
         {
           "name": "stm32h563xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_h563zi"
           ]
         },
         {
           "name": "stm32h573xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "stm32h573i_dk"
           ]
         },
         {
           "name": "stm32h5e4xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32h5e5xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_h5e5zj"
           ]
         },
         {
           "name": "stm32h5f4xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32h5f5xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "stm32h5f5j_dk"
           ]
         }
       ]
@@ -806,12 +1135,17 @@
           "name": "stm32h7p4xx",
           "cores": [
             "m7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32h7p5xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "nucleo_h7p5ii",
+            "stm32h7p5i_dk"
           ]
         }
       ]
@@ -826,24 +1160,34 @@
           "name": "stm32h7r3xx",
           "cores": [
             "m7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32h7r7xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "art_pi2"
           ]
         },
         {
           "name": "stm32h7s3xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "nucleo_h7s3l8"
           ]
         },
         {
           "name": "stm32h7s7xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "stm32h7s78_dk"
           ]
         }
       ]
@@ -859,78 +1203,112 @@
           "name": "stm32h7a3xx",
           "cores": [
             "m7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32h7a3xxq",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "nucleo_h7a3zi_q"
           ]
         },
         {
           "name": "stm32h7b0xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "fk7b0m1_vbt6",
+            "mini_stm32h7b0"
           ]
         },
         {
           "name": "stm32h7b0xxq",
           "cores": [
             "m7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32h7b3xx",
           "cores": [
             "m7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32h7b3xxq",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "stm32h7b3i_dk"
           ]
         },
         {
           "name": "stm32h723xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "fk723m1_zgt6",
+            "nucleo_h723zg"
           ]
         },
         {
           "name": "stm32h725xx",
           "cores": [
             "m7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32h730xx",
           "cores": [
             "m7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32h730xxq",
           "cores": [
             "m7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32h735xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "stm32h735g_disco"
           ]
         },
         {
           "name": "stm32h742xx",
           "cores": [
             "m7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32h743xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "armfly_stm32h743xih6",
+            "control_n1",
+            "fk743m5_xih6",
+            "google_icetower",
+            "mini_stm32h743",
+            "nandeval_h743zi",
+            "nucleo_h743zi",
+            "stm32h743_coreboard"
           ]
         },
         {
@@ -938,6 +1316,10 @@
           "cores": [
             "m7",
             "m4f"
+          ],
+          "boards": [
+            "nucleo_h745zi_q",
+            "stm32h745i_disco"
           ]
         },
         {
@@ -945,18 +1327,38 @@
           "cores": [
             "m7",
             "m4f"
+          ],
+          "boards": [
+            "arduino_giga_r1",
+            "arduino_nicla_vision",
+            "arduino_opta",
+            "arduino_portenta_h7",
+            "stm32h747i_disco",
+            "stm32h7_hdmi_board"
           ]
         },
         {
           "name": "stm32h750xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "art_pi",
+            "fk750m1_vbt6",
+            "mini_stm32h750",
+            "stm32h750b_dk",
+            "yd_stm32h750vb"
           ]
         },
         {
           "name": "stm32h753xx",
           "cores": [
             "m7"
+          ],
+          "boards": [
+            "linum",
+            "nucleo_h753zi",
+            "stm32h7_renode_reference_platform"
           ]
         },
         {
@@ -964,6 +1366,9 @@
           "cores": [
             "m7",
             "m4f"
+          ],
+          "boards": [
+            "nucleo_h755zi_q"
           ]
         },
         {
@@ -971,6 +1376,9 @@
           "cores": [
             "m7",
             "m4f"
+          ],
+          "boards": [
+            "stm32h757i_eval"
           ]
         }
       ]
@@ -985,79 +1393,105 @@
           "name": "stm32l010x4",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l010x6",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l010x8",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l010xb",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l011xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "nucleo_l011k4"
           ]
         },
         {
           "name": "stm32l031xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "nucleo_l031k6"
           ]
         },
         {
           "name": "stm32l051xx",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l053xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "nucleo_l053r8"
           ]
         },
         {
           "name": "stm32l071xx",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l072xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "b_l072z_lrwan1",
+            "dragino_lsn50",
+            "dragino_nbsn95"
           ]
         },
         {
           "name": "stm32l073xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "nucleo_l073rz",
+            "ronoth_lodev"
           ]
         },
         {
           "name": "stm32l081xx",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l083xx",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         }
       ]
     },
@@ -1071,49 +1505,65 @@
           "name": "stm32l100xb",
           "cores": [
             "m3"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l151xb",
           "cores": [
             "m3"
+          ],
+          "boards": [
+            "stm32l1_disco"
           ]
         },
         {
           "name": "stm32l151xba",
           "cores": [
             "m3"
+          ],
+          "boards": [
+            "96b_wistrio"
           ]
         },
         {
           "name": "stm32l151xc",
           "cores": [
             "m3"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l151xe",
           "cores": [
             "m3"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l152xc",
           "cores": [
             "m3"
+          ],
+          "boards": [
+            "stm32l152c_disco"
           ]
         },
         {
           "name": "stm32l152xe",
           "cores": [
             "m3"
+          ],
+          "boards": [
+            "nucleo_l152re"
           ]
         },
         {
           "name": "stm32l162xe",
           "cores": [
             "m3"
-          ]
+          ],
+          "boards": []
         }
       ]
     },
@@ -1127,114 +1577,164 @@
           "name": "stm32l412xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "apex_pro_mini",
+            "nucleo_l412rb_p"
           ]
         },
         {
           "name": "stm32l422xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l431xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l432xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "nucleo_l432kc"
           ]
         },
         {
           "name": "stm32l433xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "cygnet",
+            "nucleo_l433rc_p"
           ]
         },
         {
           "name": "stm32l451xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l452xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "nucleo_l452re"
           ]
         },
         {
           "name": "stm32l462xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l471xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l475xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "disco_l475_iot1",
+            "pandora_stm32l475"
           ]
         },
         {
           "name": "stm32l476xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "nucleo_l476rg",
+            "stm32l476g_disco"
           ]
         },
         {
           "name": "stm32l486xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l496xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "nucleo_l496zg",
+            "stm32l496g_disco"
           ]
         },
         {
           "name": "stm32l4a6xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "nucleo_l4a6zg"
           ]
         },
         {
           "name": "stm32l4p5xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l4q5xx",
           "cores": [
             "m4f"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32l4s5xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "adi_eval_adin1110ebz",
+            "adi_eval_adin2111ebz",
+            "b_l4s5i_iot01a"
           ]
         },
         {
           "name": "stm32l4r5xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "nucleo_l4r5zi",
+            "swan_r5"
           ]
         },
         {
           "name": "stm32l4r9xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "sensortile_box",
+            "stm32l4r9i_disco"
           ]
         }
       ]
@@ -1249,12 +1749,18 @@
           "name": "stm32l552xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_l552ze_q"
           ]
         },
         {
           "name": "stm32l562xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "stm32l562e_dk"
           ]
         }
       ]
@@ -1269,72 +1775,86 @@
           "name": "stm32mp131axx",
           "cores": [
             "a7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32mp131cxx",
           "cores": [
             "a7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32mp131dxx",
           "cores": [
             "a7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32mp131fxx",
           "cores": [
             "a7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32mp133axx",
           "cores": [
             "a7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32mp133cxx",
           "cores": [
             "a7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32mp133dxx",
           "cores": [
             "a7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32mp133fxx",
           "cores": [
             "a7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32mp135axx",
           "cores": [
             "a7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32mp135cxx",
           "cores": [
             "a7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32mp135dxx",
           "cores": [
             "a7"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32mp135fxx",
           "cores": [
             "a7"
+          ],
+          "boards": [
+            "stm32mp135f_dk"
           ]
         }
       ]
@@ -1349,12 +1869,19 @@
           "name": "stm32mp157cxx",
           "cores": [
             "m4"
+          ],
+          "boards": [
+            "96b_avenger96",
+            "stm32mp157x_dk2"
           ]
         },
         {
           "name": "stm32mp157fxx",
           "cores": [
             "m4"
+          ],
+          "boards": [
+            "stm32mp157x_dk2"
           ]
         }
       ]
@@ -1369,18 +1896,28 @@
           "name": "stm32mp215fxx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "stm32mp215f_dk"
           ]
         },
         {
           "name": "stm32mp255cxx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "stm32mp255c_dhsbc"
           ]
         },
         {
           "name": "stm32mp257fxx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "stm32mp257f_dk",
+            "stm32mp257f_ev1"
           ]
         }
       ]
@@ -1395,24 +1932,31 @@
           "name": "stm32n645xx",
           "cores": [
             "m55"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32n647xx",
           "cores": [
             "m55"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32n655xx",
           "cores": [
             "m55"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32n657xx",
           "cores": [
             "m55"
+          ],
+          "boards": [
+            "nucleo_n657x0_q",
+            "stm32n6570_dk"
           ]
         }
       ]
@@ -1427,18 +1971,26 @@
           "name": "stm32u031xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "nucleo_u031r8"
           ]
         },
         {
           "name": "stm32u073xx",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32u083xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "nucleo_u083rc",
+            "stm32u083c_dk"
           ]
         }
       ]
@@ -1453,24 +2005,32 @@
           "name": "stm32u375xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32u385xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_u385rg_q"
           ]
         },
         {
           "name": "stm32u3b5xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32u3c5xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_u3c5zi_q"
           ]
         }
       ]
@@ -1485,73 +2045,102 @@
           "name": "stm32u5a5xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_u5a5zj_q"
           ]
         },
         {
           "name": "stm32u5a9xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "stm32u5a9j_dk"
           ]
         },
         {
           "name": "stm32u5f7xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32u5f9xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32u5g7xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32u5g9xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "stm32u5g9j_dk1",
+            "stm32u5g9j_dk2"
           ]
         },
         {
           "name": "stm32u535xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32u545xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_u545re_q"
           ]
         },
         {
           "name": "stm32u575xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_u575zi_q"
           ]
         },
         {
           "name": "stm32u585xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "arduino_uno_q",
+            "b_u585i_iot02a",
+            "blackpill_u585ci",
+            "sensortile_box_pro",
+            "steval_stwinbx1"
           ]
         },
         {
           "name": "stm32u595xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32u599xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         }
       ]
     },
@@ -1565,24 +2154,34 @@
           "name": "stm32wb05",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "nucleo_wb05kz"
           ]
         },
         {
           "name": "stm32wb06",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32wb07",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "nucleo_wb07cc"
           ]
         },
         {
           "name": "stm32wb09",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "nucleo_wb09ke"
           ]
         }
       ]
@@ -1597,30 +2196,42 @@
           "name": "stm32wba23xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32wba25xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_wba25ce1"
           ]
         },
         {
           "name": "stm32wba52xx",
           "cores": [
             "m33"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32wba55xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_wba55cg"
           ]
         },
         {
           "name": "stm32wba65xx",
           "cores": [
             "m33"
+          ],
+          "boards": [
+            "nucleo_wba65ri",
+            "stm32wba65i_dk1"
           ]
         }
       ]
@@ -1635,6 +2246,13 @@
           "name": "stm32wb55xx",
           "cores": [
             "m4f"
+          ],
+          "boards": [
+            "flipper_zero",
+            "nucleo_wb55rg",
+            "stm32wb5mm_dk",
+            "stm32wb5mmg",
+            "weact_stm32wb55_core"
           ]
         }
       ]
@@ -1649,18 +2267,23 @@
           "name": "stm32wl30xx",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32wl31xx",
           "cores": [
             "m0+"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32wl33xx",
           "cores": [
             "m0+"
+          ],
+          "boards": [
+            "nucleo_wl33cc1"
           ]
         }
       ]
@@ -1675,24 +2298,38 @@
           "name": "stm32wle4xx",
           "cores": [
             "m4"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32wle5xx",
           "cores": [
             "m4"
+          ],
+          "boards": [
+            "lora_e5_dev_board",
+            "lora_e5_mini",
+            "olimex_lora_stm32wl_devkit",
+            "rak11160",
+            "rak3272s",
+            "rak3372",
+            "we_oceanus1ev"
           ]
         },
         {
           "name": "stm32wl54xx",
           "cores": [
             "m4"
-          ]
+          ],
+          "boards": []
         },
         {
           "name": "stm32wl55xx",
           "cores": [
             "m4"
+          ],
+          "boards": [
+            "nucleo_wl55jc"
           ]
         }
       ]
