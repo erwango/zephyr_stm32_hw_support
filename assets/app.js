@@ -2,6 +2,7 @@
 
 const GITHUB_BLOB_BASE = "https://github.com/zephyrproject-rtos/zephyr/blob/";
 const ZEPHYR_DOCS_BASE = "https://docs.zephyrproject.org/";
+const ST_SERIES_BASE = "https://www.st.com/en/microcontrollers-microprocessors/";
 const BINDINGS_PREFIX = "dts/bindings/";
 
 const state = {
@@ -24,6 +25,17 @@ async function fetchJSON(path) {
 
 function seriesShortName(name) {
   return name.replace(/^stm32/, "").replace(/x$/, "").toUpperCase();
+}
+
+function seriesProductUrl(name) {
+  const exceptions = {
+    stm32h7px: "stm32h7-series",
+    stm32h7rsx: "stm32h7-series",
+    stm32mp13x: "stm32mp1-series",
+    stm32wl3x: "stm32wl3x",
+  };
+  const page = exceptions[name] || `${name.replace(/x$/, "")}-series`;
+  return `${ST_SERIES_BASE}${page}.html`;
 }
 
 // STM32MPx parts are microprocessors: Zephyr targets one specific core (an
@@ -547,9 +559,9 @@ function renderTable(report, filter) {
   for (const s of seriesObjs) {
     const th = document.createElement("th");
     th.title = s.name;
-    const nameSpan = document.createElement("span");
-    nameSpan.textContent = seriesShortName(s.name);
-    th.appendChild(nameSpan);
+    const seriesLink = link(seriesProductUrl(s.name), seriesShortName(s.name), `${s.name} on ST.com`);
+    seriesLink.className = "series-product-link";
+    th.appendChild(seriesLink);
     if (isMpuSeries(s.name)) {
       const badge = document.createElement("span");
       badge.className = "mpu-badge";

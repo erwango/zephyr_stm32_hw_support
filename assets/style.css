@@ -233,6 +233,21 @@ thead th {
   z-index: 1;
 }
 
+.series-product-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.series-product-link:hover,
+.series-product-link:focus-visible {
+  text-decoration: underline;
+}
+
+.series-product-link:focus-visible {
+  outline: 2px solid var(--brand-yellow);
+  outline-offset: 2px;
+}
+
 .col-header-text {
   text-align: left;
 }
