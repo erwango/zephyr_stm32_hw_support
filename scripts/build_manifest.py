@@ -26,7 +26,7 @@ def sort_key(ref: str) -> tuple:
 def main() -> int:
     entries = []
     for path in sorted(DATA_DIR.glob("*.json")):
-        if path.name == "manifest.json":
+        if path.name in {"manifest.json", "cube_packages.json"}:
             continue
         data = json.loads(path.read_text())
         entries.append(

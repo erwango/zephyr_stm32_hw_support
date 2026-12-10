@@ -51,6 +51,30 @@ jobs:
             --hal-stm32-path /tmp/hal_stm32 \
             --mode inplace --output data/main.json
 
+      - name: Use hal_stm32 revision pinned by Zephyr main
+        run: |
+          revision=$(python3 - <<'PY'
+          import yaml
+
+          with open("/tmp/zephyr-main/west.yml", encoding="utf-8") as manifest_file:
+              manifest = yaml.safe_load(manifest_file)
+          project = next(
+              project
+              for project in manifest["manifest"]["projects"]
+              if project["name"] == "hal_stm32"
+          )
+          print(project["revision"])
+          PY
+          )
+          git -C /tmp/hal_stm32 fetch --depth 1 origin "$revision"
+          git -C /tmp/hal_stm32 checkout --detach FETCH_HEAD
+
+      - name: Compare STM32Cube package versions
+        run: |
+          python3 scripts/scan_cube_versions.py \
+            --hal-stm32-path /tmp/hal_stm32 \
+            --output data/cube_packages.json
+
       # Stable-release scanning (discover + scan new tags) is temporarily
       # dropped to focus on main first; existing data/v*.json snapshots are
       # left as-is and are no longer refreshed until this is reinstated.

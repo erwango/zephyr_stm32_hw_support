@@ -1,0 +1,223 @@
+{
+  "hal_stm32_commit": "5aee29b8a7597b3208e141f6c5b1831a2132e3a6",
+  "generated_at": "2026-12-10T16:08:37Z",
+  "series": {
+    "stm32c0x": {
+      "package": "STM32CubeC0",
+      "hal_version": "1.4.1",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeC0",
+      "latest_version": "1.4.1",
+      "status": "up_to_date"
+    },
+    "stm32c5x": {
+      "package": "STM32CubeC5",
+      "hal_version": "2.1.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeC5",
+      "latest_version": "2.2.0",
+      "status": "minor_difference"
+    },
+    "stm32f0x": {
+      "package": "STM32CubeF0",
+      "hal_version": "1.11.6",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeF0",
+      "latest_version": "1.12.0",
+      "status": "minor_difference"
+    },
+    "stm32f1x": {
+      "package": "STM32CubeF1",
+      "hal_version": "1.8.7",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeF1",
+      "latest_version": "1.8.7",
+      "status": "up_to_date"
+    },
+    "stm32f2x": {
+      "package": "STM32CubeF2",
+      "hal_version": "1.9.6",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeF2",
+      "latest_version": "1.9.6",
+      "status": "up_to_date"
+    },
+    "stm32f3x": {
+      "package": "STM32CubeF3",
+      "hal_version": "1.11.6",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeF3",
+      "latest_version": "1.12.0",
+      "status": "minor_difference"
+    },
+    "stm32f4x": {
+      "package": "STM32CubeF4",
+      "hal_version": "1.28.3",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeF4",
+      "latest_version": "1.29.0",
+      "status": "minor_difference"
+    },
+    "stm32f7x": {
+      "package": "STM32CubeF7",
+      "hal_version": "1.17.4",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeF7",
+      "latest_version": "1.18.0",
+      "status": "minor_difference"
+    },
+    "stm32g0x": {
+      "package": "STM32CubeG0",
+      "hal_version": "1.6.3",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeG0",
+      "latest_version": "1.6.3",
+      "status": "up_to_date"
+    },
+    "stm32g4x": {
+      "package": "STM32CubeG4",
+      "hal_version": "1.6.3",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeG4",
+      "latest_version": "1.6.3",
+      "status": "up_to_date"
+    },
+    "stm32g5x": {
+      "package": "STM32CubeG5",
+      "hal_version": "2.0.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeG5",
+      "latest_version": "2.0.0",
+      "status": "up_to_date"
+    },
+    "stm32h5x": {
+      "package": "STM32CubeH5",
+      "hal_version": "1.7.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeH5",
+      "latest_version": "1.7.0",
+      "status": "up_to_date"
+    },
+    "stm32h7px": {
+      "package": "STM32CubeH7P",
+      "hal_version": "2.0.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeH7P",
+      "latest_version": "2.0.0",
+      "status": "up_to_date"
+    },
+    "stm32h7rsx": {
+      "package": "STM32CubeH7RS",
+      "hal_version": "1.3.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeH7RS",
+      "latest_version": "1.3.0",
+      "status": "up_to_date"
+    },
+    "stm32h7x": {
+      "package": "STM32CubeH7",
+      "hal_version": "1.13.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeH7",
+      "latest_version": "1.13.1",
+      "status": "patch_difference"
+    },
+    "stm32l0x": {
+      "package": "STM32CubeL0",
+      "hal_version": "1.12.4",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeL0",
+      "latest_version": "1.12.4",
+      "status": "up_to_date"
+    },
+    "stm32l1x": {
+      "package": "STM32CubeL1",
+      "hal_version": "1.10.6",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeL1",
+      "latest_version": "1.10.6",
+      "status": "up_to_date"
+    },
+    "stm32l4x": {
+      "package": "STM32CubeL4",
+      "hal_version": "1.18.2",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeL4",
+      "latest_version": "1.18.2",
+      "status": "up_to_date"
+    },
+    "stm32l5x": {
+      "package": "STM32CubeL5",
+      "hal_version": "1.6.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeL5",
+      "latest_version": "1.6.0",
+      "status": "up_to_date"
+    },
+    "stm32mp13x": {
+      "package": "STM32CubeMP13",
+      "hal_version": "1.2.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeMP13",
+      "latest_version": "1.2.0",
+      "status": "up_to_date"
+    },
+    "stm32mp1x": {
+      "package": "STM32CubeMP1",
+      "hal_version": "1.7.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeMP1",
+      "latest_version": "1.7.0",
+      "status": "up_to_date"
+    },
+    "stm32mp2x": {
+      "package": "STM32CubeMP2",
+      "hal_version": "1.3.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeMP2",
+      "latest_version": "1.4.0",
+      "status": "minor_difference"
+    },
+    "stm32n6x": {
+      "package": "STM32CubeN6",
+      "hal_version": "1.4.1",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeN6",
+      "latest_version": "1.4.1",
+      "status": "up_to_date"
+    },
+    "stm32u0x": {
+      "package": "STM32CubeU0",
+      "hal_version": "1.3.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeU0",
+      "latest_version": "1.3.0",
+      "status": "up_to_date"
+    },
+    "stm32u3x": {
+      "package": "STM32CubeU3",
+      "hal_version": "1.4.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeU3",
+      "latest_version": "1.5.0",
+      "status": "minor_difference"
+    },
+    "stm32u5x": {
+      "package": "STM32CubeU5",
+      "hal_version": "1.9.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeU5",
+      "latest_version": "1.9.0",
+      "status": "up_to_date"
+    },
+    "stm32wb0x": {
+      "package": "STM32CubeWB0",
+      "hal_version": "1.5.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeWB0",
+      "latest_version": "1.5.0",
+      "status": "up_to_date"
+    },
+    "stm32wbax": {
+      "package": "STM32CubeWBA",
+      "hal_version": "1.10.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeWBA",
+      "latest_version": "1.11.0",
+      "status": "minor_difference"
+    },
+    "stm32wbx": {
+      "package": "STM32CubeWB",
+      "hal_version": "1.24.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeWB",
+      "latest_version": "1.25.0",
+      "status": "minor_difference"
+    },
+    "stm32wl3x": {
+      "package": "STM32CubeWL3",
+      "hal_version": "1.5.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeWL3",
+      "latest_version": "1.6.0",
+      "status": "minor_difference"
+    },
+    "stm32wlx": {
+      "package": "STM32CubeWL",
+      "hal_version": "1.6.0",
+      "repository": "https://github.com/STMicroelectronics/STM32CubeWL",
+      "latest_version": "1.6.0",
+      "status": "up_to_date"
+    }
+  }
+}

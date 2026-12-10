@@ -7,6 +7,7 @@ const BINDINGS_PREFIX = "dts/bindings/";
 const state = {
   manifest: [],
   report: null,
+  cubePackages: null,
   search: "",
   expandedCategories: new Set(),
   expandedSeries: new Set(),
@@ -314,6 +315,46 @@ function buildSectionTitleRow(colCount, label, extraNode) {
   return tr;
 }
 
+function buildCubePackageVersionRows(series) {
+  const packages = state.cubePackages?.series || {};
+  const rows = [];
+  for (const [labelText, versionKey, linked] of [
+    ["STMicroelectronics Github", "latest_version", true],
+    ["Zephyr STM32 HAL", "hal_version", false],
+  ]) {
+    const tr = document.createElement("tr");
+    tr.className = `cube-version-row${linked ? "" : " cube-version-row-divider"}`;
+
+    const label = document.createElement("td");
+    label.colSpan = metaColCount();
+    label.className = "cube-version-label";
+    label.textContent = labelText;
+    tr.appendChild(label);
+
+    for (const seriesName of series) {
+      const pkg = packages[seriesName];
+      const td = document.createElement("td");
+      td.className = `cube-version-${pkg?.status || "unknown"}`;
+      if (pkg) {
+        td.title = `${pkg.package}: ${pkg.hal_version} in Zephyr STM32 HAL; ${
+          pkg.latest_version || "no version tag found"
+        } on the official ST GitHub repository`;
+        if (linked && pkg.latest_version) {
+          td.appendChild(link(pkg.repository, pkg[versionKey]));
+        } else {
+          td.textContent = pkg[versionKey] || "unavailable";
+        }
+      } else {
+        td.textContent = "unavailable";
+        td.title = "No STM32Cube package metadata found for this series";
+      }
+      tr.appendChild(td);
+    }
+    rows.push(tr);
+  }
+  return rows;
+}
+
 // Column-label sub-header for the API coverage block (Group/Category/API/
 // [Ported %] + per-series ported %), shown once right below the "API
 // coverage" section title and above the first category row. Kept out of
@@ -570,6 +611,11 @@ function renderTable(report, filter) {
     tbody.appendChild(tr);
   }
 
+  tbody.appendChild(buildSectionTitleRow(fullWidth, "STM32Cube package versions"));
+  for (const row of buildCubePackageVersionRows(series)) {
+    tbody.appendChild(row);
+  }
+
   table.appendChild(tbody);
   enableColumnHover(table);
   container.appendChild(table);
@@ -582,8 +628,22 @@ function enableColumnHover(table) {
   const toggle = (e, on) => {
     const cell = e.target.closest("td, th");
     if (!cell || !table.contains(cell) || cell.cellIndex < 0) return;
+
+    let column = 0;
+    for (const sibling of cell.parentElement.cells) {
+      if (sibling === cell) break;
+      column += sibling.colSpan;
+    }
+
     for (const row of table.rows) {
-      row.cells[cell.cellIndex]?.classList.toggle("col-hover", on);
+      let rowColumn = 0;
+      for (const rowCell of row.cells) {
+        if (column >= rowColumn && column < rowColumn + rowCell.colSpan) {
+          rowCell.classList.toggle("col-hover", on);
+          break;
+        }
+        rowColumn += rowCell.colSpan;
+      }
     }
   };
   table.addEventListener("mouseover", (e) => toggle(e, true));
@@ -618,6 +678,7 @@ function setStatsVisible(visible) {
 
 async function init() {
   state.manifest = await fetchJSON("data/manifest.json");
+  state.cubePackages = await fetchJSON("data/cube_packages.json");
 
   const select = document.getElementById("ref-select");
   for (const entry of state.manifest) {

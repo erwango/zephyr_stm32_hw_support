@@ -412,6 +412,44 @@ tbody td {
   background: var(--color-absent-bg);
 }
 
+.cube-version-row td {
+  white-space: normal;
+}
+
+.cube-version-label {
+  text-align: left;
+  font-weight: 600;
+  background: var(--color-absent-bg);
+}
+
+.cube-version-row-divider td {
+  border-top: 1px solid var(--border);
+}
+
+.cube-version-up_to_date {
+  background: var(--color-supported-bg);
+  color: var(--color-supported);
+  font-weight: 600;
+}
+
+.cube-version-patch_difference {
+  background: var(--color-not-ported-bg);
+  color: var(--color-not-ported);
+  font-weight: 600;
+}
+
+.cube-version-minor_difference,
+.cube-version-major_difference {
+  background: #ffead5;
+  color: #b54708;
+  font-weight: 600;
+}
+
+.cube-version-unknown {
+  background: var(--color-absent-bg);
+  color: #57606a;
+}
+
 footer {
   margin: 1.5rem auto 0;
   padding: 0 1rem;
@@ -482,5 +520,13 @@ footer {
   }
   .silicon-note {
     color: #e3b341;
+  }
+  .cube-version-minor_difference,
+  .cube-version-major_difference {
+    background: #3b2517;
+    color: #f5a66b;
+  }
+  .cube-version-unknown {
+    color: #8b949e;
   }
 }

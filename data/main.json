@@ -1,8 +1,8 @@
 {
   "ref": "main",
-  "zephyr_commit": "db08068f2e68a7ac579ddde33b63f3636cabdc09",
-  "hal_stm32_commit": "f52f2737a2ecfed00dfff632b97b285c921fbb74",
-  "generated_at": "2026-12-10T03:49:02Z",
+  "zephyr_commit": "7aac83df7d8ccd06440acfbac6119f9215ed162e",
+  "hal_stm32_commit": "33c37c1c6e7c69ab953c1ad9de764b84c27846a2",
+  "generated_at": "2026-12-10T16:08:17Z",
   "series": [
     {
       "name": "stm32c0x",
@@ -2451,11 +2451,11 @@
           "binding_path": "dts/bindings/ethernet/st,stm32-ethernet.yaml",
           "driver_paths": [
             "drivers/ethernet/eth_stm32_hal_v1.c",
-            "drivers/ethernet/eth_stm32_hal2.c",
             "drivers/ethernet/eth_stm32_hal_v2.c",
             "drivers/ethernet/eth_stm32_hal_common.c",
-            "drivers/ethernet/dwc_mac/eth_stm32_dwc_ether_qos.c",
-            "drivers/ethernet/dwc_mac/eth_stm32_dwc_ether_1000.c"
+            "drivers/ethernet/eth_stm32_hal2.c",
+            "drivers/ethernet/dwc_mac/eth_stm32_dwc_ether_1000.c",
+            "drivers/ethernet/dwc_mac/eth_stm32_dwc_ether_qos.c"
           ],
           "series_support": {
             "stm32c0x": "not_available",
@@ -10442,8 +10442,8 @@
           "title": "",
           "binding_path": "dts/bindings/rtc/st,stm32-rtc.yaml",
           "driver_paths": [
-            "drivers/counter/counter_stm32_rtc.c",
-            "drivers/rtc/rtc_stm32.c"
+            "drivers/rtc/rtc_stm32.c",
+            "drivers/counter/counter_stm32_rtc.c"
           ],
           "series_support": {
             "stm32c0x": "supported",
