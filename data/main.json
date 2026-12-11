@@ -1,8 +1,8 @@
 {
   "ref": "main",
-  "zephyr_commit": "b8fd8b90e224f28bf38db2b52165d793bb3d531e",
+  "zephyr_commit": "467e846b12e6a6c2eb9436ba5e4894ed4d5c4395",
   "hal_stm32_commit": "33c37c1c6e7c69ab953c1ad9de764b84c27846a2",
-  "generated_at": "2026-12-11T06:16:31Z",
+  "generated_at": "2026-12-11T21:33:21Z",
   "series": [
     {
       "name": "stm32c0x",
@@ -1088,6 +1088,7 @@
             "m33"
           ],
           "boards": [
+            "eval_adema_apph5",
             "stm32h573i_dk"
           ]
         },

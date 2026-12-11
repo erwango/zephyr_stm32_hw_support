@@ -1,6 +1,6 @@
 {
   "hal_stm32_commit": "3b74963cff00d81a1705fd7ba80bba54cfbc853c",
-  "generated_at": "2026-12-11T06:16:39Z",
+  "generated_at": "2026-12-11T21:33:28Z",
   "series": {
     "stm32c0x": {
       "package": "STM32CubeC0",
