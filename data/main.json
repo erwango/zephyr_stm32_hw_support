@@ -2,7 +2,7 @@
   "ref": "main",
   "zephyr_commit": "1b0463223f6dba7e7ad7ceffb3bc8070219b794e",
   "hal_stm32_commit": "33c37c1c6e7c69ab953c1ad9de764b84c27846a2",
-  "generated_at": "2026-12-12T20:16:17Z",
+  "generated_at": "2026-12-13T04:58:19Z",
   "series": [
     {
       "name": "stm32c0x",
