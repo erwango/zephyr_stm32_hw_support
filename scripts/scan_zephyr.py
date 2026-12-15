@@ -183,9 +183,20 @@ CATEGORY_OVERRIDES: dict[str, tuple[str, str]] = {
 # - "st,stm32-hash": filed under dts/bindings/crypto/, but reported as its
 #   own category to distinguish it from cryptographic accelerators.
 COMPATIBLE_OVERRIDES: dict[str, tuple[str, str]] = {
+    "st,neochrom-gpu2d": ("multimedia", "graphics"),
+    "st,stm32-dma2d": ("multimedia", "graphics"),
     "st,stm32-qdec": ("timing", "qdec"),
     "st,stm32-hash": ("security", "hash"),
 }
+
+
+def resolve_binding_category(compatible: str, raw_category: str) -> tuple[str | None, str]:
+    if compatible in COMPATIBLE_OVERRIDES:
+        return COMPATIBLE_OVERRIDES[compatible]
+    if raw_category in CATEGORY_OVERRIDES:
+        return CATEGORY_OVERRIDES[raw_category]
+    return CATEGORY_GROUPS.get(raw_category), raw_category
+
 
 # Categories that are mandatory baseline requirements for any upstream SoC
 # port. Driver-presence detection is skipped for these (metadata only).
@@ -530,17 +541,10 @@ def build_report(
     for binding in bindings:
         if binding["compatible"] not in all_declared_compatibles:
             continue
-        raw_category = binding["category"]
-        if binding["compatible"] in COMPATIBLE_OVERRIDES:
-            group, category = COMPATIBLE_OVERRIDES[binding["compatible"]]
-        elif raw_category in CATEGORY_OVERRIDES:
-            group, category = CATEGORY_OVERRIDES[raw_category]
-        else:
-            category = raw_category
-            group = CATEGORY_GROUPS.get(category)
-            if group is None:
-                group = "other"
-                unmapped_categories.add(category)
+        group, category = resolve_binding_category(binding["compatible"], binding["category"])
+        if group is None:
+            group = "other"
+            unmapped_categories.add(category)
         baseline = category in BASELINE_CATEGORIES
 
         cat_entry = categories.setdefault(

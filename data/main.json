@@ -3088,10 +3088,10 @@
           "title": "ST STM32 Ethernet MAC",
           "binding_path": "dts/bindings/ethernet/st,stm32-ethernet.yaml",
           "driver_paths": [
-            "drivers/ethernet/eth_stm32_hal_v2.c",
-            "drivers/ethernet/eth_stm32_hal2.c",
-            "drivers/ethernet/eth_stm32_hal_common.c",
             "drivers/ethernet/eth_stm32_hal_v1.c",
+            "drivers/ethernet/eth_stm32_hal_v2.c",
+            "drivers/ethernet/eth_stm32_hal_common.c",
+            "drivers/ethernet/eth_stm32_hal2.c",
             "drivers/ethernet/dwc_mac/eth_stm32_dwc_ether_1000.c",
             "drivers/ethernet/dwc_mac/eth_stm32_dwc_ether_qos.c"
           ],
@@ -6249,6 +6249,56 @@
       "section": "hardware",
       "apis": [
         {
+          "compatible": "st,stm32-ltdc",
+          "title": "STM32 LCD-TFT display controller",
+          "binding_path": "dts/bindings/display/st,stm32-ltdc.yaml",
+          "driver_paths": [
+            "drivers/display/display_stm32_ltdc.c"
+          ],
+          "series_support": {
+            "stm32c0x": "not_available",
+            "stm32c5x": "not_available",
+            "stm32f0x": "not_available",
+            "stm32f1x": "not_available",
+            "stm32f2x": "not_available",
+            "stm32f3x": "not_available",
+            "stm32f4x": "supported",
+            "stm32f7x": "supported",
+            "stm32g0x": "not_available",
+            "stm32g4x": "not_available",
+            "stm32g5x": "not_available",
+            "stm32h5x": "supported",
+            "stm32h7px": "not_available",
+            "stm32h7rsx": "supported",
+            "stm32h7x": "supported",
+            "stm32l0x": "not_available",
+            "stm32l1x": "not_available",
+            "stm32l4x": "supported",
+            "stm32l5x": "not_available",
+            "stm32mp13x": "supported",
+            "stm32mp1x": "not_available",
+            "stm32mp2x": "not_ported",
+            "stm32n6x": "supported",
+            "stm32u0x": "not_available",
+            "stm32u3x": "not_available",
+            "stm32u5x": "supported",
+            "stm32wb0x": "not_available",
+            "stm32wbax": "not_available",
+            "stm32wbx": "not_available",
+            "stm32wl3x": "not_available",
+            "stm32wlx": "not_available"
+          }
+        }
+      ]
+    },
+    {
+      "group": "multimedia",
+      "name": "graphics",
+      "baseline": false,
+      "source": "devicetree",
+      "section": "hardware",
+      "apis": [
+        {
           "compatible": "st,neochrom-gpu2d",
           "title": "",
           "binding_path": "dts/bindings/display/st,neochrom-gpu2d.yaml",
@@ -6273,9 +6323,9 @@
             "stm32l1x": "not_available",
             "stm32l4x": "not_ported",
             "stm32l5x": "not_available",
-            "stm32mp13x": "not_ported",
+            "stm32mp13x": "not_available",
             "stm32mp1x": "not_available",
-            "stm32mp2x": "not_ported",
+            "stm32mp2x": "not_available",
             "stm32n6x": "supported",
             "stm32u0x": "not_available",
             "stm32u3x": "not_available",
@@ -6312,50 +6362,9 @@
             "stm32l1x": "not_available",
             "stm32l4x": "supported",
             "stm32l5x": "not_available",
-            "stm32mp13x": "not_ported",
+            "stm32mp13x": "not_available",
             "stm32mp1x": "not_available",
-            "stm32mp2x": "not_ported",
-            "stm32n6x": "supported",
-            "stm32u0x": "not_available",
-            "stm32u3x": "not_available",
-            "stm32u5x": "supported",
-            "stm32wb0x": "not_available",
-            "stm32wbax": "not_available",
-            "stm32wbx": "not_available",
-            "stm32wl3x": "not_available",
-            "stm32wlx": "not_available"
-          }
-        },
-        {
-          "compatible": "st,stm32-ltdc",
-          "title": "STM32 LCD-TFT display controller",
-          "binding_path": "dts/bindings/display/st,stm32-ltdc.yaml",
-          "driver_paths": [
-            "drivers/display/display_stm32_ltdc.c"
-          ],
-          "series_support": {
-            "stm32c0x": "not_available",
-            "stm32c5x": "not_available",
-            "stm32f0x": "not_available",
-            "stm32f1x": "not_available",
-            "stm32f2x": "not_available",
-            "stm32f3x": "not_available",
-            "stm32f4x": "supported",
-            "stm32f7x": "supported",
-            "stm32g0x": "not_available",
-            "stm32g4x": "not_available",
-            "stm32g5x": "not_available",
-            "stm32h5x": "supported",
-            "stm32h7px": "not_available",
-            "stm32h7rsx": "supported",
-            "stm32h7x": "supported",
-            "stm32l0x": "not_available",
-            "stm32l1x": "not_available",
-            "stm32l4x": "supported",
-            "stm32l5x": "not_available",
-            "stm32mp13x": "supported",
-            "stm32mp1x": "not_available",
-            "stm32mp2x": "not_ported",
+            "stm32mp2x": "not_available",
             "stm32n6x": "supported",
             "stm32u0x": "not_available",
             "stm32u3x": "not_available",
@@ -11085,8 +11094,8 @@
           "title": "",
           "binding_path": "dts/bindings/rtc/st,stm32-rtc.yaml",
           "driver_paths": [
-            "drivers/counter/counter_stm32_rtc.c",
-            "drivers/rtc/rtc_stm32.c"
+            "drivers/rtc/rtc_stm32.c",
+            "drivers/counter/counter_stm32_rtc.c"
           ],
           "series_support": {
             "stm32c0x": "supported",

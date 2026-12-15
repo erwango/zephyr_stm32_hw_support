@@ -4,7 +4,17 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from scan_zephyr import load_boards_by_soc
+from scan_zephyr import load_boards_by_soc, resolve_binding_category
+
+
+class BindingCategoryTest(unittest.TestCase):
+    def test_graphics_compatibles_override_display_binding_category(self):
+        for compatible in ("st,neochrom-gpu2d", "st,stm32-dma2d"):
+            with self.subTest(compatible=compatible):
+                self.assertEqual(
+                    resolve_binding_category(compatible, "display"),
+                    ("multimedia", "graphics"),
+                )
 
 
 class BoardCatalogTest(unittest.TestCase):

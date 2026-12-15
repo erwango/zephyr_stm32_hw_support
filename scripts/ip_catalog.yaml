@@ -46,8 +46,10 @@ ips:
   dcmi: {categories: ["multimedia/video"]}
   jpeg: {categories: ["multimedia/video"]}
   ltdc: {categories: ["multimedia/display"]}
-  dma2d: {categories: ["multimedia/display"]}
-  gfxmmu: {categories: ["multimedia/display"]}
+  dma2d: {categories: ["multimedia/graphics"]}
+  gpu2d: {categories: ["multimedia/graphics"]}
+  gpu2d: {categories: ["multimedia/graphics"]}
+  gfxmmu: {categories: ["multimedia/graphics"]}
   dsi: {categories: ["multimedia/mipi-dsi"]}
 
   eth: {categories: ["communication/ethernet"]}
