@@ -1,6 +1,6 @@
 {
-  "hal_stm32_commit": "3b74963cff00d81a1705fd7ba80bba54cfbc853c",
-  "generated_at": "2026-12-15T10:25:21Z",
+  "hal_stm32_commit": "33c37c1c6e7c69ab953c1ad9de764b84c27846a2",
+  "generated_at": "2026-12-16T00:50:10Z",
   "series": {
     "stm32c0x": {
       "package": "STM32CubeC0",
@@ -193,10 +193,10 @@
     },
     "stm32wbax": {
       "package": "STM32CubeWBA",
-      "hal_version": "1.10.0",
+      "hal_version": "1.11.0",
       "repository": "https://github.com/STMicroelectronics/STM32CubeWBA",
       "latest_version": "1.11.0",
-      "status": "minor_difference"
+      "status": "up_to_date"
     },
     "stm32wbx": {
       "package": "STM32CubeWB",

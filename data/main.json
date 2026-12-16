@@ -1,8 +1,8 @@
 {
   "ref": "main",
-  "zephyr_commit": "4dc6bbf9941dc381157102a30286a43185936e8a",
+  "zephyr_commit": "b08def0bd64ebb52556d6978b3d63d01d8f04fbd",
   "hal_stm32_commit": "33c37c1c6e7c69ab953c1ad9de764b84c27846a2",
-  "generated_at": "2026-12-15T10:25:11Z",
+  "generated_at": "2026-12-16T00:49:58Z",
   "series": [
     {
       "name": "stm32c0x",
@@ -4254,7 +4254,7 @@
       "apis": [
         {
           "compatible": "st,stm32-otgfs",
-          "title": "",
+          "title": "STM32 OTGFS controller",
           "binding_path": "dts/bindings/usb/st,stm32-otgfs.yaml",
           "driver_paths": [
             "drivers/usb/device/usb_dc_stm32.c"
@@ -4295,7 +4295,7 @@
         },
         {
           "compatible": "st,stm32-otghs",
-          "title": "",
+          "title": "STM32 OTGHS controller",
           "binding_path": "dts/bindings/usb/st,stm32-otghs.yaml",
           "driver_paths": [
             "drivers/usb/device/usb_dc_stm32.c"
@@ -4352,7 +4352,7 @@
             "stm32f7x": "not_ported",
             "stm32g0x": "supported",
             "stm32g4x": "supported",
-            "stm32g5x": "not_ported",
+            "stm32g5x": "supported",
             "stm32h5x": "supported",
             "stm32h7px": "not_ported",
             "stm32h7rsx": "not_ported",
