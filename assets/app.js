@@ -214,16 +214,17 @@ function buildCoverageBadge(stats) {
   return badge;
 }
 
-// Total count of distinct upstream-supported SoCs, across all series. Shown
+// Total counts of distinct upstream-supported SoCs and boards, across all series. Shown
 // alongside the Ported % stats (no trustable source to compare this count
 // against, so it stays a plain total rather than a coverage ratio).
-function buildSocCountBadge(report) {
+function buildSupportCountBadge(report) {
   if (!state.showStats) return null;
   const total = report.series.reduce((sum, s) => sum + s.socs.length, 0);
+  const boardTotal = countBoards(report.series.flatMap((s) => s.socs));
   const badge = document.createElement("span");
   badge.className = "coverage-badge";
-  badge.textContent = `${total} SoCs supported`;
-  badge.title = "Total number of distinct STM32 SoCs with upstream Zephyr support";
+  badge.textContent = `${total} SoCs supported, ${boardTotal === null ? "\u2013" : boardTotal} boards`;
+  badge.title = "Total number of distinct STM32 SoCs and upstream boards";
   return badge;
 }
 
@@ -604,7 +605,7 @@ function renderTable(report, filter) {
   const tbody = document.createElement("tbody");
   const fullWidth = cols + series.length;
 
-  tbody.appendChild(buildSectionTitleRow(fullWidth, "SoC (Boards) Coverage", buildSocCountBadge(report)));
+  tbody.appendChild(buildSectionTitleRow(fullWidth, "SoC (Boards) Coverage", buildSupportCountBadge(report)));
   for (const row of buildSeriesRows(report, seriesObjs, cols)) {
     tbody.appendChild(row);
   }
