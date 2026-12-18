@@ -1,8 +1,8 @@
 {
   "ref": "main",
-  "zephyr_commit": "1806ef86003089850b6e460fd17d7313c132cb5d",
+  "zephyr_commit": "1de993feda50638ad9286993f4b150fcae4e3fe8",
   "hal_stm32_commit": "44f60d4270787f9cd0f41366b493c590dced4870",
-  "generated_at": "2026-12-17T18:08:13Z",
+  "generated_at": "2026-12-18T10:52:06Z",
   "series": [
     {
       "name": "stm32c0x",
@@ -3089,12 +3089,12 @@
           "title": "ST STM32 Ethernet MAC",
           "binding_path": "dts/bindings/ethernet/st,stm32-ethernet.yaml",
           "driver_paths": [
-            "drivers/ethernet/eth_stm32_hal_v2.c",
-            "drivers/ethernet/eth_stm32_hal2.c",
-            "drivers/ethernet/eth_stm32_hal_common.c",
             "drivers/ethernet/eth_stm32_hal_v1.c",
-            "drivers/ethernet/dwc_mac/eth_stm32_dwc_ether_1000.c",
-            "drivers/ethernet/dwc_mac/eth_stm32_dwc_ether_qos.c"
+            "drivers/ethernet/eth_stm32_hal_v2.c",
+            "drivers/ethernet/eth_stm32_hal_common.c",
+            "drivers/ethernet/eth_stm32_hal2.c",
+            "drivers/ethernet/dwc_mac/eth_stm32_dwc_ether_qos.c",
+            "drivers/ethernet/dwc_mac/eth_stm32_dwc_ether_1000.c"
           ],
           "series_support": {
             "stm32c0x": "not_available",
@@ -5741,8 +5741,8 @@
           "title": "",
           "binding_path": "dts/bindings/sdhc/st,stm32-sdmmc.yaml",
           "driver_paths": [
-            "drivers/disk/sdmmc_stm32.c",
-            "drivers/sdhc/sdhc_stm32.c"
+            "drivers/sdhc/sdhc_stm32.c",
+            "drivers/disk/sdmmc_stm32.c"
           ],
           "series_support": {
             "stm32c0x": "not_available",
@@ -11095,8 +11095,8 @@
           "title": "",
           "binding_path": "dts/bindings/rtc/st,stm32-rtc.yaml",
           "driver_paths": [
-            "drivers/counter/counter_stm32_rtc.c",
-            "drivers/rtc/rtc_stm32.c"
+            "drivers/rtc/rtc_stm32.c",
+            "drivers/counter/counter_stm32_rtc.c"
           ],
           "series_support": {
             "stm32c0x": "supported",

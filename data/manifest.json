@@ -2,8 +2,8 @@
   {
     "ref": "main",
     "file": "main.json",
-    "zephyr_commit": "1806ef86003089850b6e460fd17d7313c132cb5d",
-    "generated_at": "2026-12-17T18:08:13Z"
+    "zephyr_commit": "1de993feda50638ad9286993f4b150fcae4e3fe8",
+    "generated_at": "2026-12-18T10:52:06Z"
   },
   {
     "ref": "v4.5.0",
