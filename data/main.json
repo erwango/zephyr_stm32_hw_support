@@ -1,8 +1,8 @@
 {
   "ref": "main",
-  "zephyr_commit": "1de993feda50638ad9286993f4b150fcae4e3fe8",
-  "hal_stm32_commit": "44f60d4270787f9cd0f41366b493c590dced4870",
-  "generated_at": "2026-12-18T10:52:06Z",
+  "zephyr_commit": "d88c6c5eb88d7e9d1331e6f084a5980e4150615f",
+  "hal_stm32_commit": "987b6ffa732a41ccab5c81375aa64656661c46b4",
+  "generated_at": "2026-12-18T17:56:26Z",
   "series": [
     {
       "name": "stm32c0x",
@@ -1618,6 +1618,20 @@
           ]
         },
         {
+          "name": "stm32l442xx",
+          "cores": [
+            "m4f"
+          ],
+          "boards": []
+        },
+        {
+          "name": "stm32l443xx",
+          "cores": [
+            "m4f"
+          ],
+          "boards": []
+        },
+        {
           "name": "stm32l451xx",
           "cores": [
             "m4f"
@@ -1719,6 +1733,20 @@
           ]
         },
         {
+          "name": "stm32l4s7xx",
+          "cores": [
+            "m4f"
+          ],
+          "boards": []
+        },
+        {
+          "name": "stm32l4s9xx",
+          "cores": [
+            "m4f"
+          ],
+          "boards": []
+        },
+        {
           "name": "stm32l4r5xx",
           "cores": [
             "m4f"
@@ -1727,6 +1755,13 @@
             "nucleo_l4r5zi",
             "swan_r5"
           ]
+        },
+        {
+          "name": "stm32l4r7xx",
+          "cores": [
+            "m4f"
+          ],
+          "boards": []
         },
         {
           "name": "stm32l4r9xx",
