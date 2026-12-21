@@ -1,8 +1,8 @@
 {
   "ref": "main",
-  "zephyr_commit": "0b2eef3fa26e079cbc33f09088ba6bdafaa8abfd",
+  "zephyr_commit": "a23a6a2bda4dc306e4cbbcba2dde87409cde638e",
   "hal_stm32_commit": "987b6ffa732a41ccab5c81375aa64656661c46b4",
-  "generated_at": "2026-12-20T17:33:21Z",
+  "generated_at": "2026-12-21T12:26:58Z",
   "series": [
     {
       "name": "stm32c0x",
@@ -7064,7 +7064,7 @@
             "stm32l1x": "not_available",
             "stm32l4x": "supported",
             "stm32l5x": "supported",
-            "stm32mp13x": "not_ported",
+            "stm32mp13x": "supported",
             "stm32mp1x": "not_ported",
             "stm32mp2x": "not_ported",
             "stm32n6x": "supported",
