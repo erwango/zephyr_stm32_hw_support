@@ -1,8 +1,8 @@
 {
   "ref": "main",
-  "zephyr_commit": "96283452d1fb6c816892f9aef7de88a81f5e5885",
+  "zephyr_commit": "e9b9464cc798b76da369a4a03328531940284f2c",
   "hal_stm32_commit": "987b6ffa732a41ccab5c81375aa64656661c46b4",
-  "generated_at": "2026-12-28T23:05:50Z",
+  "generated_at": "2026-12-29T13:12:18Z",
   "series": [
     {
       "name": "stm32c0x",
@@ -3125,12 +3125,12 @@
           "title": "ST STM32 Ethernet MAC",
           "binding_path": "dts/bindings/ethernet/st,stm32-ethernet.yaml",
           "driver_paths": [
+            "drivers/ethernet/eth_stm32_hal_v1.c",
             "drivers/ethernet/eth_stm32_hal_v2.c",
             "drivers/ethernet/eth_stm32_hal_common.c",
-            "drivers/ethernet/eth_stm32_hal_v1.c",
             "drivers/ethernet/eth_stm32_hal2.c",
-            "drivers/ethernet/dwc_mac/eth_stm32_dwc_ether_1000.c",
-            "drivers/ethernet/dwc_mac/eth_stm32_dwc_ether_qos.c"
+            "drivers/ethernet/dwc_mac/eth_stm32_dwc_ether_qos.c",
+            "drivers/ethernet/dwc_mac/eth_stm32_dwc_ether_1000.c"
           ],
           "series_support": {
             "stm32c0x": "not_available",
