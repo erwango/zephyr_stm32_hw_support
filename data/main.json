@@ -1,8 +1,8 @@
 {
   "ref": "main",
-  "zephyr_commit": "2cbdb9050799e81c2e7b46fc58cbe85e1ddcb7f6",
+  "zephyr_commit": "620079ee2075c231c35916dc84c46b96215b03bd",
   "hal_stm32_commit": "987b6ffa732a41ccab5c81375aa64656661c46b4",
-  "generated_at": "2027-01-01T13:17:17Z",
+  "generated_at": "2027-01-01T20:37:16Z",
   "series": [
     {
       "name": "stm32c0x",
@@ -915,6 +915,7 @@
             "nucleo_g431rb",
             "rh02_plus_2026",
             "usb2canfdv2",
+            "usbcanfd_lin",
             "usbcanfd_solo",
             "weact_stm32g431_core"
           ]
@@ -6673,6 +6674,56 @@
             "stm32wbx": "not_available",
             "stm32wl3x": "not_available",
             "stm32wlx": "not_available"
+          }
+        }
+      ]
+    },
+    {
+      "group": "other",
+      "name": "lin",
+      "baseline": false,
+      "source": "devicetree",
+      "section": "hardware",
+      "apis": [
+        {
+          "compatible": "st,stm32-lin",
+          "title": "",
+          "binding_path": "dts/bindings/lin/st,stm32-lin.yaml",
+          "driver_paths": [
+            "drivers/lin/lin_stm32.c"
+          ],
+          "series_support": {
+            "stm32c0x": "absent",
+            "stm32c5x": "absent",
+            "stm32f0x": "absent",
+            "stm32f1x": "absent",
+            "stm32f2x": "absent",
+            "stm32f3x": "absent",
+            "stm32f4x": "absent",
+            "stm32f7x": "absent",
+            "stm32g0x": "absent",
+            "stm32g4x": "supported",
+            "stm32g5x": "absent",
+            "stm32h5x": "absent",
+            "stm32h7px": "absent",
+            "stm32h7rsx": "absent",
+            "stm32h7x": "absent",
+            "stm32l0x": "absent",
+            "stm32l1x": "absent",
+            "stm32l4x": "absent",
+            "stm32l5x": "absent",
+            "stm32mp13x": "absent",
+            "stm32mp1x": "absent",
+            "stm32mp2x": "absent",
+            "stm32n6x": "absent",
+            "stm32u0x": "absent",
+            "stm32u3x": "absent",
+            "stm32u5x": "absent",
+            "stm32wb0x": "absent",
+            "stm32wbax": "absent",
+            "stm32wbx": "absent",
+            "stm32wl3x": "absent",
+            "stm32wlx": "absent"
           }
         }
       ]
