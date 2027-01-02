@@ -1,8 +1,8 @@
 {
   "ref": "main",
-  "zephyr_commit": "620079ee2075c231c35916dc84c46b96215b03bd",
+  "zephyr_commit": "a9bbd57eb6ae42f0a814e9462ef1813f7612a2b1",
   "hal_stm32_commit": "987b6ffa732a41ccab5c81375aa64656661c46b4",
-  "generated_at": "2027-01-01T20:37:16Z",
+  "generated_at": "2027-01-02T11:50:15Z",
   "series": [
     {
       "name": "stm32c0x",
@@ -3875,6 +3875,47 @@
             "stm32mp13x": "absent",
             "stm32mp1x": "absent",
             "stm32mp2x": "absent",
+            "stm32n6x": "absent",
+            "stm32u0x": "absent",
+            "stm32u3x": "absent",
+            "stm32u5x": "absent",
+            "stm32wb0x": "absent",
+            "stm32wbax": "absent",
+            "stm32wbx": "absent",
+            "stm32wl3x": "absent",
+            "stm32wlx": "absent"
+          }
+        },
+        {
+          "compatible": "st,mbox-stm32-ipcc",
+          "title": "",
+          "binding_path": "dts/bindings/mbox/st,mbox-stm32-ipcc.yaml",
+          "driver_paths": [
+            "drivers/mbox/mbox_stm32_ipcc.c"
+          ],
+          "series_support": {
+            "stm32c0x": "absent",
+            "stm32c5x": "absent",
+            "stm32f0x": "absent",
+            "stm32f1x": "absent",
+            "stm32f2x": "absent",
+            "stm32f3x": "absent",
+            "stm32f4x": "absent",
+            "stm32f7x": "absent",
+            "stm32g0x": "absent",
+            "stm32g4x": "absent",
+            "stm32g5x": "absent",
+            "stm32h5x": "absent",
+            "stm32h7px": "absent",
+            "stm32h7rsx": "absent",
+            "stm32h7x": "absent",
+            "stm32l0x": "absent",
+            "stm32l1x": "absent",
+            "stm32l4x": "absent",
+            "stm32l5x": "absent",
+            "stm32mp13x": "absent",
+            "stm32mp1x": "absent",
+            "stm32mp2x": "supported",
             "stm32n6x": "absent",
             "stm32u0x": "absent",
             "stm32u3x": "absent",
